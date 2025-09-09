@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceza Hukuku - Avukat Abdulkadir Boğaz | Kahramanmaraş</title>
+    <meta name="description" content="Ceza Hukuku alanında uzman Avukat Abdulkadir Boğaz. Soruşturma, kovuşturma, temyiz ve istinaf aşamalarında profesyonel savunma hizmetleri.">
+    <meta name="keywords" content="ceza hukuku, ceza avukatı, soruşturma, kovuşturma, temyiz, istinaf, kahramanmaraş ceza avukatı">
+    <meta name="author" content="Avukat Abdulkadir Boğaz">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',      // Siyah
+                        secondary: '#1e3a8a',    // Koyu mavi
+                        accent: '#d4af37',       // Altın sarısı
+                        white: '#ffffff',        // Beyaz
+                        gray: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            200: '#e5e7eb',
+                            300: '#d1d5db',
+                            400: '#9ca3af',
+                            500: '#6b7280',
+                            600: '#4b5563',
+                            700: '#374151',
+                            800: '#1f2937',
+                            900: '#111827'
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Montserrat', 'sans-serif'],
+                        'sans': ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        /* Mobile Menu Styles */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 9999;
+            transition: left 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-menu.active {
+            left: 0;
+        }
+        
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 1rem 0;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu a:hover {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+        }
+        
+        .mobile-menu-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        /* Mobile Menu Button */
+        #mobileMenuButton {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        #mobileMenuButton:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #d4af37;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .desktop-nav {
+                display: none;
+            }
+            
+            #mobileMenuButton {
+                display: block;
+            }
+        }
+        
+        @media (min-width: 1025px) {
+            #mobileMenuButton {
+                display: none;
+            }
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-900 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl lg:text-4xl font-serif font-bold text-white drop-shadow-lg">
+                        Avukat Abdulkadir Boğaz
+                    </h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Anasayfa</a>
+                    <a href="about.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Hakkımda</a>
+                    <a href="ceza.index.html" class="text-accent font-medium">Ceza Hukuku</a>
+                    <a href="aile.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Aile Hukuku</a>
+                    <a href="contact.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">İletişim</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobileMenuButton" class="lg:hidden text-white p-2 hover:bg-white/10 rounded">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="mobile-menu">
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Anasayfa</a>
+            <a href="about.html">Hakkımda</a>
+            <a href="ceza.index.html">Ceza Hukuku</a>
+            <a href="aile.index.html">Aile Hukuku</a>
+            <a href="contact.html">İletişim</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-br from-primary to-accent text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-gavel text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6">
+                    Ceza Hukuku
+                </h1>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Ceza hukuku alanında deneyimimle, müvekkillerimin haklarını en iyi şekilde savunuyorum
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ceza Hukuku Açıklaması -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Ceza Hukuku Nedir?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+                    Ceza hukuku, bireylerin toplum içinde nasıl davranması gerektiğini belirleyen, suç sayılan fiillere karşı devletin koyduğu yaptırımları düzenleyen hukuk dalıdır. Bu hukuk dalı, toplumda düzeni sağlamak ve bireylerin haklarını korumak için var olur.
+                </p>
+            </div>
+            
+            <!-- Ceza Hukukunun Amaçları -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12">
+                <h3 class="text-3xl font-serif font-bold text-primary mb-8 text-center">Ceza Hukukunun Amaçları ve Önemi</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl">
+                        <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-shield-alt text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Toplumsal Düzeni Korumak</h4>
+                        <p class="text-gray-600 text-sm">Ceza hukuku sayesinde toplumda belirlenen kurallara uyulması sağlanır.</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-exclamation-triangle text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Caydırıcılık</h4>
+                        <p class="text-gray-600 text-sm">İnsanları suç işlememeye yönlendirir. Cezalar, potansiyel suçlular üzerinde önleyici bir etki yaratır.</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl">
+                        <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-heart text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Mağduru Korumak</h4>
+                        <p class="text-gray-600 text-sm">Suç işlenirse mağdurun hakları gözetilir ve zararının giderilmesi sağlanır.</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-balance-scale text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Adalet Sağlamak</h4>
+                        <p class="text-gray-600 text-sm">Suç işleyen kişilere hak ettikleri ceza uygulanarak toplumda adalet duygusu pekişir.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-primary mb-6">Ceza Hukukunun Kapsamı</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            Ceza hukuku işte bu sınırları belirler ve ihlal edildiğinde devreye girerek yaptırımları uygular. Bu alan, hem maddi ceza hukuku (hangi fiiller suçtur ve cezaları nelerdir?) hem de usul ceza hukuku (bu fiiller nasıl soruşturulur ve kovuşturulur?) olmak üzere iki temel bölüme ayrılır.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-gavel text-primary text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary mb-2">Maddi Ceza Hukuku</h4>
+                                    <p class="text-gray-600 text-sm">Hangi fiiller suçtur ve cezaları nelerdir?</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-balance-scale text-accent text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary mb-2">Usul Ceza Hukuku</h4>
+                                    <p class="text-gray-600 text-sm">Bu fiiller nasıl soruşturulur ve kovuşturulur?</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-primary mb-6">Ceza Hukukunda Hangi Konular Ele Alınır?</h3>
+                        <div class="space-y-4">
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Suçlar ve Ceza Yargılaması</h4>
+                                <p class="text-gray-600 text-sm">Ceza yargılaması, bir kişinin suç işleyip işlemediğini tespit etmek amacıyla yürütülen hukuki bir süreçtir.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Malvarlığına Karşı İşlenen Suçlar</h4>
+                                <p class="text-gray-600 text-sm">Hırsızlık, dolandırıcılık gibi ekonomik güvenliği tehdit eden suçlar.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Kasten Öldürme ve Adam Öldürme</h4>
+                                <p class="text-gray-600 text-sm">Bir kişinin hayatına kasten son verme, ceza hukukunun en ağır suçlarından biridir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Detaylı Suç Türleri -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12">
+                <h3 class="text-3xl font-serif font-bold text-primary mb-8 text-center">Ceza Hukuku Alanları ve Suç Tipleri</h3>
+                
+                <!-- Suç Tipleri -->
+                <div class="mb-12">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-6 text-center">Suç Tipleri</h4>
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="p-6 bg-gradient-to-br from-red-50 to-red-100 rounded-xl border-l-4 border-red-500">
+                            <h5 class="font-bold text-red-700 mb-3 text-lg">Ağır Suçlar (Ciddi Suçlar)</h5>
+                            <p class="text-gray-600 text-sm mb-3">İnsan hayatını veya toplum düzenini ciddi şekilde tehdit eden fiillerdir.</p>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li>• Cinayet</li>
+                                <li>• Tecavüz</li>
+                                <li>• Silahlı soygun</li>
+                            </ul>
+                            <p class="text-gray-600 text-sm mt-2 font-semibold">Cezalar: Uzun süreli hapis cezaları</p>
+                        </div>
+                        
+                        <div class="p-6 bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl border-l-4 border-yellow-500">
+                            <h5 class="font-bold text-yellow-700 mb-3 text-lg">Hafif Suçlar</h5>
+                            <p class="text-gray-600 text-sm mb-3">Toplum düzenini orta derecede etkileyen fiillerdir.</p>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li>• Küçük hırsızlık</li>
+                                <li>• Yaralama</li>
+                                <li>• Dolandırıcılık</li>
+                            </ul>
+                            <p class="text-gray-600 text-sm mt-2 font-semibold">Cezalar: Kısa hapis veya para cezası</p>
+                        </div>
+                        
+                        <div class="p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-xl border-l-4 border-green-500">
+                            <h5 class="font-bold text-green-700 mb-3 text-lg">Kabahatler</h5>
+                            <p class="text-gray-600 text-sm mb-3">Küçük ölçekli suçlardır.</p>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li>• Trafik ihlali</li>
+                                <li>• Çevreyi kirletme</li>
+                                <li>• Kamu düzenini bozma</li>
+                            </ul>
+                            <p class="text-gray-600 text-sm mt-2 font-semibold">Cezalar: Para cezası veya kısa süreli tedbirler</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sık Karşılaşılan Suçlar -->
+                <div class="mb-8">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-6 text-center">Sık Karşılaşılan Suçlar</h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-hand-holding-usd text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Hırsızlık</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Başkasına ait malın izinsiz alınmasıdır. Örneğin bir kişinin evinden veya iş yerinden eşya almak.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-sm font-semibold">Ceza: 1–5 yıl hapis, TCK 141-142</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-money-bill-wave text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Dolandırıcılık</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            İnsanları aldatıp haksız kazanç sağlamak. Örnek: Sahte fatura ile para almak.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-sm font-semibold">Ceza: 2–6 yıl hapis, TCK 157</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-pink-50 to-pink-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-user-shield text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Taciz ve Cinsel Suçlar</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Fiziksel veya sözlü saldırı, rızasız dokunma gibi eylemler.
+                        </p>
+                        <div class="bg-pink-100 p-3 rounded-lg">
+                            <p class="text-pink-700 text-sm font-semibold">Ceza: 1–15 yıl hapis, failin durumuna göre değişir</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-pills text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Uyuşturucu Suçları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Bulundurma, ticaret, kullanma.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-sm font-semibold">Ceza: 2–12 yıl hapis, TCK 188-191</p>
+                    </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-laptop-code text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Bilişim Suçları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            İnternet üzerinden dolandırıcılık, veri hırsızlığı, siber saldırılar.
+                        </p>
+                        <div class="bg-blue-100 p-3 rounded-lg">
+                            <p class="text-blue-700 text-sm font-semibold">Ceza: 1–5 yıl hapis veya para cezası, TCK 243</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-car text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Trafik Suçları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Alkollü araç kullanmak, hız sınırını aşmak, trafik kurallarına uymamak.
+                        </p>
+                        <div class="bg-orange-100 p-3 rounded-lg">
+                            <p class="text-orange-700 text-sm font-semibold">Ceza: Para cezası, ehliyetin geçici alınması, ağır kazalarda hapis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Avukatın Rolü -->
+            <div class="bg-gradient-to-r from-accent/10 to-primary/10 p-8 rounded-2xl shadow-xl">
+                <h3 class="text-3xl font-serif font-bold text-primary mb-8 text-center">Ceza Hukukunda Avukatın Rolü</h3>
+                
+                <!-- Avukat Kimdir -->
+                <div class="mb-8">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-4 text-center">Avukat Kimdir?</h4>
+                    <div class="bg-white p-6 rounded-xl mb-6">
+                        <p class="text-gray-700 leading-relaxed text-center">
+                            Avukat, hukuk eğitimi almış, baroya kayıtlı ve yetkili kişidir. Ceza hukuku bağlamında, suç isnadı altında olan kişilerin haklarını korumak ve savunmasını hazırlamakla görevlidir. Sanığın lehine olan tüm hukuki yolları kullanır, süreç boyunca rehberlik eder ve adil yargılanmasını sağlar.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Avukatın Görevleri -->
+                <div class="mb-8">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-6 text-center">Ceza Hukukunda Avukatın Görevleri</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-search text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Savunmayı Hazırlamak ve Strateji Belirlemek</h5>
+                            <p class="text-gray-600 text-sm">Avukat, suç isnadına karşı sanığın lehine delilleri toplar ve değerlendirir. Tanık ifadelerini analiz eder, eksik veya hatalı delillere itiraz eder.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-comments text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Müvekkile Hukuki Danışmanlık Vermek</h5>
+                            <p class="text-gray-600 text-sm">Tutuklama, gözaltı veya mahkeme süreçleri hakkında bilgilendirme yapar. Sanığın haklarını, olası cezaları ve sürecin her aşamasında ne yapması gerektiğini açıklar.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-gavel text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Mahkemede Temsil Etmek</h5>
+                            <p class="text-gray-600 text-sm">Ceza davası süresince sanığın mahkeme önünde etkin bir şekilde temsil edilmesini sağlar. Duruşmada söz alır, delillere itiraz eder, tanıkları sorgular.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-shield-alt text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Hakların Korunmasını Sağlamak</h5>
+                            <p class="text-gray-600 text-sm">Gözaltı, tutuklama veya sorgu sırasında sanığın haklarının ihlal edilmesini engeller. Avukatı olmayan bir kişi, kendini savunmada yanlış ifade verebilir.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-arrow-down text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Cezanın Azaltılması veya Alternatif Çözümler Sunmak</h5>
+                            <p class="text-gray-600 text-sm">İyi hal, suçtan pişmanlık, sosyal durum veya suçun niteliğine göre ceza indirimlerini savunma stratejisine dahil eder.</p>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-heart text-primary text-xl"></i>
+                            </div>
+                            <h5 class="font-bold text-primary mb-3">Psikolojik ve Stratejik Destek Sağlamak</h5>
+                            <p class="text-gray-600 text-sm">Ceza davaları çoğu zaman stresli ve karmaşıktır. Avukat, hukuki rehberlik yanında moral ve stratejik destek de verir.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Neden Avukat Gerekli -->
+                <div class="bg-white p-8 rounded-xl">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-6 text-center">Ceza Hukukunda Avukatın Neden Gereklidir?</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-balance-scale text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                    <h5 class="font-bold text-primary mb-2">Adil Yargılanma Hakkı İçin</h5>
+                                    <p class="text-gray-600 text-sm">Anayasa ve uluslararası hukuk, her sanığın adil yargılanma hakkına sahip olduğunu belirtir. Avukat, bu hakkın korunmasını sağlar.</p>
+                            </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                    <h5 class="font-bold text-primary mb-2">Hatalı ve Haksız Kararları Önlemek İçin</h5>
+                                    <p class="text-gray-600 text-sm">Avukat, eksik, hatalı veya hukuka aykırı delillerin mahkemede kullanılmasını engeller.</p>
+                            </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-shield-alt text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                    <h5 class="font-bold text-primary mb-2">Hak Kaybını Önlemek İçin</h5>
+                                    <p class="text-gray-600 text-sm">Tutuklama, gözaltı veya delil sunma sırasında hak kaybını engeller. Avukatsız savunma yapmak, ciddi hak kayıplarına yol açabilir.</p>
+                            </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-info-circle text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                    <h5 class="font-bold text-primary mb-2">Süreç Hakkında Bilgi ve Rehberlik Sağlamak İçin</h5>
+                                    <p class="text-gray-600 text-sm">Ceza hukuku davaları karmaşık ve teknik olabilir. Avukat, sanığa her aşamada ne yapması gerektiğini öğretir.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Ceza Hukuku Hizmetlerim
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Soruşturma aşamasından temyiz aşamasına kadar tüm süreçlerde profesyonel savunma
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Investigation Phase -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-accent">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-search text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Soruşturma Aşaması</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Soruşturma aşamasında müvekkilinizin haklarını koruyarak, 
+                        en etkili savunma stratejisini belirliyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            İfade verme sürecinde eşlik
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Delil toplama ve değerlendirme
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Tutuklama kararlarına itiraz
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Prosecution Phase -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-primary">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-balance-scale text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Kovuşturma Aşaması</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Mahkeme sürecinde güçlü savunma stratejileri ile 
+                        müvekkilinizin çıkarlarını koruyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Duruşma savunması
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Tanık dinletme
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Hukuki itirazlar
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Appeal Phase -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-accent">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-gavel text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Temyiz ve İstinaf</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Mahkeme kararlarına karşı üst mahkemelerde 
+                        etkili temyiz ve istinaf başvuruları yapıyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Temyiz dilekçesi hazırlama
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            İstinaf başvuruları
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Anayasa Mahkemesi başvuruları
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Criminal Law Areas -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Ceza Hukuku Alanlarım
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Geniş yelpazede ceza hukuku alanlarında deneyim ve uzmanlık
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-shield-alt text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Mala Karşı Suçlar</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Hırsızlık, dolandırıcılık, zimmet, güveni kötüye kullanma</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-user-shield text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Kişiye Karşı Suçlar</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Yaralama, öldürme, tehdit, hakaret, sövme</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-lock text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Özel Hayata Karşı Suçlar</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Haberleşmenin gizliliğini ihlal, konut dokunulmazlığını ihlal</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-car text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Trafik Suçları</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Trafik kazaları, alkollü araç kullanma, ehliyet iptali</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-laptop text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Bilişim Suçları</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Bilişim sistemlerine müdahale, veri hırsızlığı, siber suçlar</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-briefcase text-red-600 text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Ekonomik Suçlar</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Vergi kaçakçılığı, kara para aklama, sahte belge düzenleme</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Hukuki Başarılar
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Müvekkillerimin haklarını koruduğum önemli davalar
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Beraat Kararı</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Mala karşı suç iddiasıyla yargılanan müvekkilim için, 
+                        delillerin yetersizliğini ortaya koyarak beraat kararı elde ettim.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Cezada İndirim</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Trafik kazası davasında, müvekkilimin lehine olan 
+                        delilleri sunarak cezada önemli indirim sağladım.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Temyizde Başarı</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Yerel mahkeme kararını temyiz ederek, 
+                        üst mahkemeden lehte karar almayı başardım.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Tutuklama İptali</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Soruşturma aşamasında tutuklanan müvekkilim için, 
+                        tutuklama kararının iptalini sağladım.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me for Criminal Law -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mb-6">
+                    Neden Ceza Hukuku İçin Beni Seçmelisiniz?
+                </h2>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Ceza hukuku alanındaki deneyimim ve uzmanlığım
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-graduation-cap text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Üniversite Deneyimi</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Üniversitede ceza hukuku dersleri vererek, teorik bilgilerimi pratik uygulamalarla birleştirdim.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-balance-scale text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Kapsamlı Savunma</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Soruşturma aşamasından temyiz aşamasına kadar tüm süreçlerde etkili savunma stratejileri uyguluyorum.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Güvenilir İletişim</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Müvekkillerimle şeffaf iletişim kurarak, süreç boyunca bilgilendirme yapıyorum.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Haklar ve Savunma -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Haklar ve Savunma
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ceza hukuku sürecinde sahip olduğunuz haklar ve savunma yolları
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handcuffs text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-primary mb-4 text-center">Tutuklama ve Gözaltı</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Suç şüphesi ile kişi gözaltına alınabilir veya tutuklanabilir</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Gözaltı süresi: Genellikle 24–48 saat</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Tutuklama kararı mahkeme tarafından alınır</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gavel text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-primary mb-4 text-center">Avukat Hakkı</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Her şüpheli veya sanık avukat bulundurabilir</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Avukat, kişinin haklarını savunur</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Süreçte rehberlik eder</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-primary mb-4 text-center">Savunma Hakkı</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Mahkeme önünde kendini savunma hakkı</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Delillere itiraz etme hakkı</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span>Tanık dinleme ve belge sunma hakları</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ceza Süreci -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Ceza Süreci Nasıl İşler?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ceza hukuku sürecinin aşamaları ve her aşamada neler olur
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-primary font-bold text-xl">1</span>
+                    </div>
+                    <h3 class="font-bold text-primary mb-2">Soruşturma</h3>
+                    <p class="text-gray-600 text-sm">Suç şüphesi üzerine polis veya savcılık tarafından deliller toplanır</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-primary font-bold text-xl">2</span>
+                    </div>
+                    <h3 class="font-bold text-primary mb-2">Gözaltı/Tutuklama</h3>
+                    <p class="text-gray-600 text-sm">Suçun ciddiyetine göre uygulanır</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-primary font-bold text-xl">3</span>
+                    </div>
+                    <h3 class="font-bold text-primary mb-2">İddianame</h3>
+                    <p class="text-gray-600 text-sm">Savcılık suçun mahkemede görülmesi için iddianame hazırlar</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-primary font-bold text-xl">4</span>
+                    </div>
+                    <h3 class="font-bold text-primary mb-2">Mahkeme</h3>
+                    <p class="text-gray-600 text-sm">Duruşmalar yapılır, savunmalar dinlenir</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-primary font-bold text-xl">5</span>
+                    </div>
+                    <h3 class="font-bold text-primary mb-2">Hüküm/Temyiz</h3>
+                    <p class="text-gray-600 text-sm">Mahkeme kararı verilir, gerekirse üst mahkemelere itiraz edilebilir</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Güncel Mevzuat -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Güncel Mevzuat ve Örnekler
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Türk Ceza Kanunu örnekleri ve güncel yasal düzenlemeler
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-6">TCK (Türk Ceza Kanunu) Örnekleri</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-accent/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">TCK 155: Hırsızlık</h4>
+                            <p class="text-gray-600 text-sm">Başkasına ait malın izinsiz alınması</p>
+                        </div>
+                        <div class="p-4 bg-accent/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">TCK 157: Dolandırıcılık</h4>
+                            <p class="text-gray-600 text-sm">Hileli yollarla maddi menfaat sağlama</p>
+                        </div>
+                        <div class="p-4 bg-accent/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">TCK 191: Uyuşturucu Suçları</h4>
+                            <p class="text-gray-600 text-sm">Uyuşturucu madde ile ilgili suçlar</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-6">Örnek Davalar</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-primary/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">Hırsızlık Davası</h4>
+                            <p class="text-gray-600 text-sm">Hırsızlık yapan kişi, mağdurun şikayeti ile yargılanır ve 3 yıl hapis cezası alır.</p>
+                        </div>
+                        <div class="p-4 bg-primary/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">Dolandırıcılık Davası</h4>
+                            <p class="text-gray-600 text-sm">Sahte fatura ile para alan kişi 4 yıl hapis cezasına çarptırılır.</p>
+                        </div>
+                        <div class="p-4 bg-primary/10 rounded-lg">
+                            <h4 class="font-bold text-primary mb-2">Yargıtay Kararları</h4>
+                            <p class="text-gray-600 text-sm">Mahkeme kararları ve kanun değişiklikleri basit ve anlaşılır şekilde açıklanır.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                Ceza Hukuku Danışmanlığı İhtiyacınız mı Var?
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                Hemen iletişime geçin ve hukuki sorunlarınızı çözelim.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="contact.html" class="group bg-accent hover:bg-accent/90 text-primary font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <span>Randevu Al / Bize Ulaşın</span>
+                    <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                </a>
+                <a href="tel:+905532010953" class="group bg-transparent border-2 border-primary hover:border-accent text-primary hover:text-accent font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-phone mr-2 group-hover:scale-110 transition-transform duration-300"></i>
+                    <span>Hemen Ara</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-accent mb-4">Avukat Abdulkadir Boğaz</h3>
+                    <p class="text-white/90 leading-relaxed mb-6">
+                        Kahramanmaraş Barosu'na kayıtlı olarak güven, şeffaflık ve hesap verebilirlik ilkeleriyle 
+                        hukuki danışmanlık hizmeti sunuyorum.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-facebook-f text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-twitter text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdulkadir-bo%C4%9Faz-a0a2bb176/" target="_blank" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-linkedin-in text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-instagram text-accent group-hover:text-primary"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Hızlı Linkler</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-white/90 hover:text-accent transition-colors">Anasayfa</a>
+                        <a href="about.html" class="block text-white/90 hover:text-accent transition-colors">Hakkımda</a>
+                        <a href="ceza.index.html" class="block text-accent transition-colors">Ceza Hukuku</a>
+                        <a href="aile.index.html" class="block text-white/90 hover:text-accent transition-colors">Aile Hukuku</a>
+                        <a href="contact.html" class="block text-white/90 hover:text-accent transition-colors">İletişim</a>
+                    </div>
+                </div>
+                
+                <!-- Practice Areas -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Uzmanlık Alanları</h4>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-gavel text-accent mr-2"></i>
+                            <span>Ceza Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-heart text-accent mr-2"></i>
+                            <span>Aile Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-comments text-accent mr-2"></i>
+                            <span>Hukuki Danışmanlık</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-file-contract text-accent mr-2"></i>
+                            <span>Sözleşme Hazırlama</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">İletişim</h4>
+                    <div class="space-y-2">
+                        <a href="tel:05532010953" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-phone text-accent mr-2"></i>
+                            <span>0553 201 09 53</span>
+                        </a>
+                        <a href="mailto:abdulkadirbgz@gmail.com" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-envelope text-accent mr-2"></i>
+                            <span>abdulkadirbgz@gmail.com</span>
+                        </a>
+                        <a href="https://www.google.com/maps/place/MECELLE+HUKUK+B%C3%9CROSU/@37.5994061,36.8368731,17z/data=!3m1!4b1!4m6!3m5!1s0x152ddba54bf554c1:0x5df2a7a46070bc53!8m2!3d37.5994061!4d36.8368731!16s%2Fg%2F11hc_8f1z1?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-map-marker-alt text-accent mr-2"></i>
+                            <span>Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv.<br>
+                            Soylu Sitesi A Blok Kat: -1 Daire: 5<br>
+                            46050 Onikişubat / Kahramanmaraş</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-8 pt-8 text-center">
+                <p class="text-white/70">&copy; 2025 Avukat Abdulkadir Boğaz. Tüm hakları saklıdır.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="privacy.html" class="text-white/70 hover:text-accent transition-colors">Gizlilik Sözleşmesi</a>
+                    <a href="sss.html" class="text-white/70 hover:text-accent transition-colors">SSS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905532010953?text=Merhaba%20Av.%20Abdulkadir%20Bogaz%2C%20ceza%20hukuku%20danismanligi%20almak%20istiyorum" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cookie Banner -->
+    <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-accent shadow-2xl z-50 transform translate-y-full transition-transform duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-cookie-bite text-accent text-2xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Çerez Kullanımı</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Web sitemizde size en iyi deneyimi sunabilmek için çerezler kullanıyoruz. 
+                        <a href="cookie-policy.html" class="text-accent hover:underline font-medium">Çerez politikamızı</a> 
+                        inceleyebilir ve tercihlerinizi yönetebilirsiniz.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 lg:gap-3">
+                    <button id="acceptAllCookies" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-check mr-1"></i>Kabul Et
+                    </button>
+                    <button id="rejectAllCookies" class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-times mr-1"></i>Reddet
+                    </button>
+                    <button id="cookieSettings" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-cog mr-1"></i>Ayarlar
+                    </button>
+                    <button id="remindLater" class="bg-gray-100 hover:bg-gray-200 text-gray-600 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-clock mr-1"></i>Daha Sonra
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Settings Modal -->
+    <div id="cookieModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-serif font-bold text-primary">
+                            <i class="fas fa-cog text-accent mr-2"></i>Çerez Ayarları
+                        </h2>
+                        <button id="closeCookieModal" class="text-gray-400 hover:text-gray-600 text-2xl">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Zorunlu Çerezler -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Zorunlu Çerezler</h3>
+                                    <p class="text-sm text-gray-600">Web sitesinin temel işlevleri için gerekli</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="necessaryCookies" checked disabled class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="necessaryCookies" class="ml-2 text-sm text-gray-600">Zorunlu</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler web sitesinin düzgün çalışması için gereklidir ve devre dışı bırakılamaz.
+                            </p>
+                        </div>
+
+                        <!-- Analitik Çerezler -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Analitik Çerezler</h3>
+                                    <p class="text-sm text-gray-600">Web sitesi kullanımını analiz etmek için</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="analyticsCookies" class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="analyticsCookies" class="ml-2 text-sm text-gray-600">İzin Ver</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler, web sitesinin nasıl kullanıldığını anlamamıza yardımcı olur.
+                            </p>
+                        </div>
+
+                        <!-- Pazarlama Çerezleri -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Pazarlama Çerezleri</h3>
+                                    <p class="text-sm text-gray-600">Kişiselleştirilmiş reklamlar için</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="marketingCookies" class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="marketingCookies" class="ml-2 text-sm text-gray-600">İzin Ver</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler, size daha alakalı reklamlar göstermek için kullanılır.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 mt-8">
+                        <button id="saveCookieSettings" class="flex-1 bg-accent hover:bg-accent/90 text-primary font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                            <i class="fas fa-save mr-2"></i>Ayarları Kaydet
+                        </button>
+                        <button id="acceptAllModal" class="flex-1 bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                            <i class="fas fa-check mr-2"></i>Tümünü Kabul Et
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Security Code
+        (function(){
+            'use strict';
+            
+            // F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S, Ctrl+A, Ctrl+P, Ctrl+Shift+C, Ctrl+Shift+J, Ctrl+Shift+K engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 123 || // F12
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 73) || // Ctrl+Shift+I
+                    (e.ctrlKey && e.keyCode === 85) || // Ctrl+U
+                    (e.ctrlKey && e.keyCode === 83) || // Ctrl+S
+                    (e.ctrlKey && e.keyCode === 65) || // Ctrl+A
+                    (e.ctrlKey && e.keyCode === 80) || // Ctrl+P
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 67) || // Ctrl+Shift+C
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 74) || // Ctrl+Shift+J
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 75)) { // Ctrl+Shift+K
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Sağ tık engelleme
+            document.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Metin seçimi engelleme
+            document.addEventListener('selectstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Sürükleme engelleme
+            document.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Developer tools detection
+            var devtools = {open: false, orientation: null};
+            var threshold = 160;
+            
+            setInterval(function() {
+                if (window.outerHeight - window.innerHeight > threshold || 
+                    window.outerWidth - window.innerWidth > threshold) {
+                    if (!devtools.open) {
+                        devtools.open = true;
+                        window.console.clear();
+                        window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                        window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                        window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+                        document.body.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;background:#000;color:#fff;font-size:24px;text-align:center;">Bu siteyi hacklemeye çalışıyorsun!<br>Lütfen sayfayı yenile ve normal şekilde kullan.</div>';
+                    }
+                } else {
+                    devtools.open = false;
+                }
+            }, 100);
+            
+            // Console uyarıları
+            window.console.clear();
+            window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+            window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+            window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+            
+            // Ctrl+U engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 85 && e.ctrlKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Debugger trap
+            setInterval(function() {
+                debugger;
+            }, 50);
+            
+            // Ctrl+Shift+C engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 67 && e.ctrlKey && e.shiftKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            var consoleOpen = false;
+            setInterval(function() {
+                if (consoleOpen) {
+                    window.console.clear();
+                    window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                    window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                }
+            }, 100);
+        })();
+        
+        // Orijinal JavaScript kodları
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary/95', 'backdrop-blur-md');
+            } else {
+                navbar.classList.remove('bg-primary/95', 'backdrop-blur-md');
+            }
+        });
+        
+        if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+        
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Close mobile menu when clicking outside
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Cookie Management System
+        class CookieManager {
+            constructor() {
+                this.cookieBanner = document.getElementById('cookieBanner');
+                this.cookieModal = document.getElementById('cookieModal');
+                this.consent = this.getConsent();
+                this.init();
+            }
+
+            init() {
+                // Show banner if no consent given
+                if (!this.consent) {
+                    this.showBanner();
+                } else {
+                    this.loadScripts();
+                }
+
+                this.bindEvents();
+            }
+
+            bindEvents() {
+                // Banner buttons
+                document.getElementById('acceptAllCookies').addEventListener('click', () => this.acceptAll());
+                document.getElementById('rejectAllCookies').addEventListener('click', () => this.rejectAll());
+                document.getElementById('cookieSettings').addEventListener('click', () => this.showModal());
+                document.getElementById('remindLater').addEventListener('click', () => this.remindLater());
+
+                // Modal buttons
+                document.getElementById('closeCookieModal').addEventListener('click', () => this.hideModal());
+                document.getElementById('saveCookieSettings').addEventListener('click', () => this.saveSettings());
+                document.getElementById('acceptAllModal').addEventListener('click', () => this.acceptAll());
+
+                // Close modal on outside click
+                this.cookieModal.addEventListener('click', (e) => {
+                    if (e.target === this.cookieModal) {
+                        this.hideModal();
+                    }
+                });
+            }
+
+            showBanner() {
+                setTimeout(() => {
+                    this.cookieBanner.classList.remove('translate-y-full');
+                }, 1000);
+            }
+
+            hideBanner() {
+                this.cookieBanner.classList.add('translate-y-full');
+            }
+
+            showModal() {
+                this.cookieModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+
+            hideModal() {
+                this.cookieModal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+
+            acceptAll() {
+                this.setConsent({
+                    necessary: true,
+                    analytics: true,
+                    marketing: true,
+                    timestamp: Date.now()
+                });
+                this.hideBanner();
+                this.hideModal();
+                this.loadScripts();
+            }
+
+            rejectAll() {
+                this.setConsent({
+                    necessary: true,
+                    analytics: false,
+                    marketing: false,
+                    timestamp: Date.now()
+                });
+                this.hideBanner();
+                this.loadScripts();
+            }
+
+            remindLater() {
+                this.hideBanner();
+                // Show again after 24 hours
+                setTimeout(() => {
+                    if (!this.consent) {
+                        this.showBanner();
+                    }
+                }, 24 * 60 * 60 * 1000);
+            }
+
+            saveSettings() {
+                const analytics = document.getElementById('analyticsCookies').checked;
+                const marketing = document.getElementById('marketingCookies').checked;
+
+                this.setConsent({
+                    necessary: true,
+                    analytics: analytics,
+                    marketing: marketing,
+                    timestamp: Date.now()
+                });
+                this.hideBanner();
+                this.hideModal();
+                this.loadScripts();
+            }
+
+            setConsent(consent) {
+                localStorage.setItem('cookieConsent', JSON.stringify(consent));
+                this.consent = consent;
+            }
+
+            getConsent() {
+                const stored = localStorage.getItem('cookieConsent');
+                if (stored) {
+                    try {
+                        return JSON.parse(stored);
+                    } catch (e) {
+                        return null;
+                    }
+                }
+                return null;
+            }
+
+            loadScripts() {
+                if (!this.consent) return;
+
+                // Load analytics scripts if consented
+                if (this.consent.analytics) {
+                    this.loadAnalyticsScripts();
+                }
+
+                // Load marketing scripts if consented
+                if (this.consent.marketing) {
+                    this.loadMarketingScripts();
+                }
+            }
+
+            loadAnalyticsScripts() {
+                // Google Analytics example (replace with your tracking ID)
+                const script = document.createElement('script');
+                script.type = 'text/plain';
+                script.setAttribute('data-consent', 'analytics');
+                script.innerHTML = `
+                    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+                    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+                    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+                    ga('create', 'GA_TRACKING_ID', 'auto');
+                    ga('send', 'pageview');
+                `;
+                document.head.appendChild(script);
+            }
+
+            loadMarketingScripts() {
+                // Facebook Pixel example (replace with your pixel ID)
+                const script = document.createElement('script');
+                script.type = 'text/plain';
+                script.setAttribute('data-consent', 'marketing');
+                script.innerHTML = `
+                    !function(f,b,e,v,n,t,s)
+                    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                    n.queue=[];t=b.createElement(e);t.async=!0;
+                    t.src=v;s=b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t,s)}(window, document,'script',
+                    'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', 'YOUR_PIXEL_ID');
+                    fbq('track', 'PageView');
+                `;
+                document.head.appendChild(script);
+            }
+        }
+
+        // Initialize cookie manager when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new CookieManager();
+        });
+        
+    </script>
+</body>
+</html>

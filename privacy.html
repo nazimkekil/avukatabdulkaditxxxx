@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Sözleşmesi - Avukat Abdulkadir Boğaz | Kahramanmaraş</title>
+    <meta name="description" content="Avukat Abdulkadir Boğaz gizlilik sözleşmesi. Kişisel verilerin korunması, veri güvenliği ve gizlilik politikası hakkında detaylı bilgiler.">
+    <meta name="keywords" content="gizlilik sözleşmesi, kişisel veri korunması, avukat gizlilik politikası">
+    <meta name="author" content="Avukat Abdulkadir Boğaz">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',      // Siyah
+                        secondary: '#1e3a8a',    // Koyu mavi
+                        accent: '#d4af37',       // Altın sarısı
+                        white: '#ffffff',        // Beyaz
+                        gray: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            200: '#e5e7eb',
+                            300: '#d1d5db',
+                            400: '#9ca3af',
+                            500: '#6b7280',
+                            600: '#4b5563',
+                            700: '#374151',
+                            800: '#1f2937',
+                            900: '#111827'
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Montserrat', 'sans-serif'],
+                        'sans': ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        /* Mobile Menu Styles */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 9999;
+            transition: left 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-menu.active {
+            left: 0;
+        }
+        
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 1rem 0;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu a:hover {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+        }
+        
+        .mobile-menu-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        /* Mobile Menu Button */
+        #mobileMenuButton {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        #mobileMenuButton:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #d4af37;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .desktop-nav {
+                display: none;
+            }
+            
+            #mobileMenuButton {
+                display: block;
+            }
+        }
+        
+        @media (min-width: 1025px) {
+            #mobileMenuButton {
+                display: none;
+            }
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-900 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl lg:text-4xl font-serif font-bold text-white drop-shadow-lg">
+                        Avukat Abdulkadir Boğaz
+                    </h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Anasayfa</a>
+                    <a href="about.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Hakkımda</a>
+                    <a href="ceza.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Ceza Hukuku</a>
+                    <a href="aile.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Aile Hukuku</a>
+                    <a href="contact.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">İletişim</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobileMenuButton" class="lg:hidden text-white p-2 hover:bg-white/10 rounded">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="mobile-menu">
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Anasayfa</a>
+            <a href="about.html">Hakkımda</a>
+            <a href="ceza.index.html">Ceza Hukuku</a>
+            <a href="aile.index.html">Aile Hukuku</a>
+            <a href="contact.html">İletişim</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-br from-primary to-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-shield-alt text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6">
+                    Gizlilik Sözleşmesi
+                </h1>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Kişisel verilerinizin korunması ve gizlilik politikamız hakkında detaylı bilgiler
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Content -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="prose prose-lg max-w-none">
+                <div class="bg-gray-50 p-8 rounded-2xl mb-8">
+                    <h2 class="text-2xl font-serif font-bold text-primary mb-4">Son Güncelleme: 2025</h2>
+                    <p class="text-gray-600">
+                        Bu gizlilik sözleşmesi, Avukat Abdulkadir Boğaz'ın kişisel verilerinizi nasıl topladığı, 
+                        kullandığı ve koruduğu hakkında bilgi vermektedir. Bu sözleşmeyi dikkatlice okuyun.
+                    </p>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Section 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-info-circle text-accent mr-3"></i>
+                            1. Toplanan Bilgiler
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Hukuki danışmanlık hizmeti sunarken aşağıdaki kişisel bilgilerinizi toplayabilirim:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>Kimlik Bilgileri:</strong> Ad, soyad, T.C. kimlik numarası, doğum tarihi</li>
+                                <li><strong>İletişim Bilgileri:</strong> Telefon numarası, e-posta adresi, adres bilgileri</li>
+                                <li><strong>Hukuki Bilgiler:</strong> Dava konusu, dosya numarası, mahkeme bilgileri</li>
+                                <li><strong>Finansal Bilgiler:</strong> Gelir durumu, mal varlığı (gerekli olduğunda)</li>
+                                <li><strong>Teknik Bilgiler:</strong> IP adresi, tarayıcı bilgileri, çerezler</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-cogs text-accent mr-3"></i>
+                            2. Bilgilerin Kullanım Amacı
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Topladığım kişisel bilgilerinizi aşağıdaki amaçlarla kullanırım:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li>Hukuki danışmanlık ve temsil hizmeti sunmak</li>
+                                <li>Dava süreçlerini yönetmek ve takip etmek</li>
+                                <li>Müvekkilimle iletişim kurmak</li>
+                                <li>Yasal yükümlülüklerimi yerine getirmek</li>
+                                <li>Hizmet kalitesini artırmak</li>
+                                <li>Web sitesi performansını analiz etmek</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-shield-alt text-accent mr-3"></i>
+                            3. Veri Güvenliği
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Kişisel verilerinizin güvenliğini sağlamak için aşağıdaki önlemleri alırım:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>Şifreleme:</strong> Hassas bilgiler şifrelenerek saklanır</li>
+                                <li><strong>Erişim Kontrolü:</strong> Sadece yetkili kişiler verilere erişebilir</li>
+                                <li><strong>Güvenli Depolama:</strong> Veriler güvenli sunucularda saklanır</li>
+                                <li><strong>Düzenli Yedekleme:</strong> Veriler düzenli olarak yedeklenir</li>
+                                <li><strong>Antivirus Koruması:</strong> Sistemler sürekli güncel antivirus yazılımlarıyla korunur</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 4 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-share-alt text-accent mr-3"></i>
+                            4. Bilgi Paylaşımı
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Kişisel bilgilerinizi aşağıdaki durumlar dışında üçüncü kişilerle paylaşmam:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li>Yasal zorunluluk durumunda (mahkeme kararı, savcılık talebi)</li>
+                                <li>Müvekkilimin açık rızası ile</li>
+                                <li>Hukuki danışmanlık hizmeti için gerekli olduğunda</li>
+                                <li>Hayati tehlike durumunda</li>
+                                <li>Kamu güvenliği için gerekli olduğunda</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 5 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-clock text-accent mr-3"></i>
+                            5. Veri Saklama Süresi
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Kişisel verilerinizi aşağıdaki süreler boyunca saklarım:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>Dava Dosyaları:</strong> Dava sonuçlandıktan sonra 10 yıl</li>
+                                <li><strong>Danışmanlık Kayıtları:</strong> 5 yıl</li>
+                                <li><strong>Muhasebe Kayıtları:</strong> Yasal süre (10 yıl)</li>
+                                <li><strong>İletişim Kayıtları:</strong> 3 yıl</li>
+                                <li><strong>Web Sitesi Verileri:</strong> 2 yıl</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 6 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-user-check text-accent mr-3"></i>
+                            6. Haklarınız
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                KVKK kapsamında aşağıdaki haklara sahipsiniz:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>Bilgi Alma Hakkı:</strong> Verilerinizin işlenip işlenmediğini öğrenme</li>
+                                <li><strong>Erişim Hakkı:</strong> İşlenen verilerinize erişim talep etme</li>
+                                <li><strong>Düzeltme Hakkı:</strong> Yanlış bilgilerin düzeltilmesini isteme</li>
+                                <li><strong>Silme Hakkı:</strong> Verilerinizin silinmesini talep etme</li>
+                                <li><strong>İtiraz Hakkı:</strong> Veri işlemeye itiraz etme</li>
+                                <li><strong>Zararın Giderilmesi:</strong> Zarar durumunda tazminat talep etme</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 7 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fab fa-whatsapp text-accent mr-3"></i>
+                            7. WhatsApp İletişimi
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                WhatsApp üzerinden iletişim kurduğunuzda:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li>Mesajlarınız end-to-end şifreleme ile korunur</li>
+                                <li>Konuşma geçmişi güvenli sunucularda saklanır</li>
+                                <li>Mesajlar sadece hukuki danışmanlık amacıyla kullanılır</li>
+                                <li>Üçüncü kişilerle paylaşılmaz (yasal zorunluluk hariç)</li>
+                                <li>İstediğiniz zaman mesaj geçmişini silebilirsiniz</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Section 8 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-cookie-bite text-accent mr-3"></i>
+                            8. Çerezler (Cookies)
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Web sitemizde aşağıdaki çerez türlerini kullanırım:
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 ml-4">
+                                <li><strong>Zorunlu Çerezler:</strong> Site işlevselliği için gerekli</li>
+                                <li><strong>Analitik Çerezler:</strong> Site kullanımını analiz etmek için</li>
+                                <li><strong>Performans Çerezleri:</strong> Site performansını ölçmek için</li>
+                                <li><strong>Fonksiyonel Çerezler:</strong> Kullanıcı tercihlerini hatırlamak için</li>
+                            </ul>
+                            <p class="mt-4">
+                                Çerezleri tarayıcı ayarlarınızdan yönetebilirsiniz.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Section 9 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-phone text-accent mr-3"></i>
+                            9. İletişim
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Gizlilik sözleşmesi ile ilgili sorularınız için:
+                            </p>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <p><strong>Avukat Abdulkadir Boğaz</strong></p>
+                                <p>Telefon: 0553 201 09 53</p>
+                                <p>E-posta: abdulkadirbgz@gmail.com</p>
+                                <p>Adres: Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv.<br>
+                                Soylu Sitesi A Blok Kat: -1 Daire: 5<br>
+                                46050 Onikişubat / Kahramanmaraş</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 10 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover-lift">
+                        <h2 class="text-2xl font-serif font-bold text-primary mb-4 flex items-center">
+                            <i class="fas fa-edit text-accent mr-3"></i>
+                            10. Değişiklikler
+                        </h2>
+                        <div class="text-gray-600 leading-relaxed space-y-4">
+                            <p>
+                                Bu gizlilik sözleşmesini gerektiğinde güncelleyebilirim. Önemli değişiklikler 
+                                durumunda size e-posta veya web sitesi üzerinden bildirim yaparım. 
+                                Sözleşmenin güncel halini web sitemizden takip edebilirsiniz.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-serif font-bold mb-6">
+                Sorularınız mı Var?
+            </h2>
+            <p class="text-xl text-white/90 mb-12 max-w-3xl mx-auto">
+                Gizlilik sözleşmesi hakkında merak ettiğiniz konular varsa, benimle iletişime geçin.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="contact.html" class="group bg-accent hover:bg-accent/90 text-primary font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <span>İletişime Geçin</span>
+                    <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                </a>
+                <a href="tel:+905532010953" class="group bg-transparent border-2 border-white hover:border-accent text-white hover:text-accent font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-phone mr-2 group-hover:scale-110 transition-transform duration-300"></i>
+                    <span>Hemen Ara</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-accent mb-4">Avukat Abdulkadir Boğaz</h3>
+                    <p class="text-white/90 leading-relaxed mb-6">
+                        Kahramanmaraş Barosu'na kayıtlı olarak güven, şeffaflık ve hesap verebilirlik ilkeleriyle 
+                        hukuki danışmanlık hizmeti sunuyorum.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-facebook-f text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-twitter text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdulkadir-bo%C4%9Faz-a0a2bb176/" target="_blank" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-linkedin-in text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-instagram text-accent group-hover:text-primary"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Hızlı Linkler</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-white/90 hover:text-accent transition-colors">Anasayfa</a>
+                        <a href="about.html" class="block text-white/90 hover:text-accent transition-colors">Hakkımda</a>
+                        <a href="ceza.index.html" class="block text-white/90 hover:text-accent transition-colors">Ceza Hukuku</a>
+                        <a href="aile.index.html" class="block text-white/90 hover:text-accent transition-colors">Aile Hukuku</a>
+                        <a href="contact.html" class="block text-white/90 hover:text-accent transition-colors">İletişim</a>
+                    </div>
+                </div>
+                
+                <!-- Practice Areas -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Uzmanlık Alanları</h4>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-gavel text-accent mr-2"></i>
+                            <span>Ceza Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-heart text-accent mr-2"></i>
+                            <span>Aile Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-comments text-accent mr-2"></i>
+                            <span>Hukuki Danışmanlık</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-file-contract text-accent mr-2"></i>
+                            <span>Sözleşme Hazırlama</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">İletişim</h4>
+                    <div class="space-y-2">
+                        <a href="tel:05532010953" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-phone text-accent mr-2"></i>
+                            <span>0553 201 09 53</span>
+                        </a>
+                        <a href="mailto:abdulkadirbgz@gmail.com" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-envelope text-accent mr-2"></i>
+                            <span>abdulkadirbgz@gmail.com</span>
+                        </a>
+                        <a href="https://www.google.com/maps/place/MECELLE+HUKUK+B%C3%9CROSU/@37.5994061,36.8368731,17z/data=!3m1!4b1!4m6!3m5!1s0x152ddba54bf554c1:0x5df2a7a46070bc53!8m2!3d37.5994061!4d36.8368731!16s%2Fg%2F11hc_8f1z1?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-map-marker-alt text-accent mr-2"></i>
+                            <span>Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv.<br>
+                            Soylu Sitesi A Blok Kat: -1 Daire: 5<br>
+                            46050 Onikişubat / Kahramanmaraş</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-8 pt-8 text-center">
+                <p class="text-white/70">&copy; 2025 Avukat Abdulkadir Boğaz. Tüm hakları saklıdır.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="privacy.html" class="text-accent transition-colors">Gizlilik Sözleşmesi</a>
+                    <a href="sss.html" class="text-white/70 hover:text-accent transition-colors">SSS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-accent shadow-2xl z-50 transform translate-y-full transition-transform duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-cookie-bite text-accent text-2xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Çerez Kullanımı</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Web sitemizde size en iyi deneyimi sunabilmek için çerezler kullanıyoruz. 
+                        <a href="cookie-policy.html" class="text-accent hover:underline font-medium">Çerez politikamızı</a> 
+                        inceleyebilir ve tercihlerinizi yönetebilirsiniz.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 lg:gap-3">
+                    <button id="acceptAllCookies" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-check mr-1"></i>Kabul Et
+                    </button>
+                    <button id="rejectAllCookies" class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-times mr-1"></i>Reddet
+                    </button>
+                    <button id="cookieSettings" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-cog mr-1"></i>Ayarlar
+                    </button>
+                    <button id="remindLater" class="bg-gray-100 hover:bg-gray-200 text-gray-600 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-clock mr-1"></i>Daha Sonra
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Settings Modal -->
+    <div id="cookieModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-[60] opacity-0 invisible transition-all duration-300">
+        <div class="bg-white rounded-lg shadow-xl max-w-md w-full p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-semibold text-primary">Çerez Ayarları</h3>
+                <button id="closeCookieModal" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <p class="text-gray-600 text-sm mb-4">
+                Web sitemizde kullanılan çerez türlerini buradan yönetebilirsiniz.
+            </p>
+            <div class="space-y-4 mb-6">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Zorunlu Çerezler</label>
+                        <p class="text-xs text-gray-500">Web sitesinin çalışması için gereklidir.</p>
+                    </div>
+                    <input type="checkbox" checked disabled class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Analitik Çerezler</label>
+                        <p class="text-xs text-gray-500">Site performansını anlamamıza yardımcı olur.</p>
+                    </div>
+                    <input type="checkbox" id="analyticsCookies" class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Pazarlama Çerezleri</label>
+                        <p class="text-xs text-gray-500">Size özel reklamlar sunmak için kullanılır.</p>
+                    </div>
+                    <input type="checkbox" id="marketingCookies" class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+            </div>
+            <div class="flex justify-end gap-3">
+                <button id="saveCookieSettings" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-5 py-2 rounded-lg text-sm transition-colors duration-200">
+                    <i class="fas fa-save mr-1"></i>Ayarları Kaydet
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905532010953?text=Merhaba%20Av.%20Abdulkadir%20Bogaz%2C%20hukuki%20danismanlik%20almak%20istiyorum" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Security Code
+        (function(){
+            'use strict';
+            
+            // F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S, Ctrl+A, Ctrl+P, Ctrl+Shift+C, Ctrl+Shift+J, Ctrl+Shift+K engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 123 || // F12
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 73) || // Ctrl+Shift+I
+                    (e.ctrlKey && e.keyCode === 85) || // Ctrl+U
+                    (e.ctrlKey && e.keyCode === 83) || // Ctrl+S
+                    (e.ctrlKey && e.keyCode === 65) || // Ctrl+A
+                    (e.ctrlKey && e.keyCode === 80) || // Ctrl+P
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 67) || // Ctrl+Shift+C
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 74) || // Ctrl+Shift+J
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 75)) { // Ctrl+Shift+K
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Sağ tık engelleme
+            document.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Metin seçimi engelleme
+            document.addEventListener('selectstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Sürükleme engelleme
+            document.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Developer tools detection
+            var devtools = {open: false, orientation: null};
+            var threshold = 160;
+            
+            setInterval(function() {
+                if (window.outerHeight - window.innerHeight > threshold || 
+                    window.outerWidth - window.innerWidth > threshold) {
+                    if (!devtools.open) {
+                        devtools.open = true;
+                        window.console.clear();
+                        window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                        window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                        window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+                        document.body.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;background:#000;color:#fff;font-size:24px;text-align:center;">Bu siteyi hacklemeye çalışıyorsun!<br>Lütfen sayfayı yenile ve normal şekilde kullan.</div>';
+                    }
+                } else {
+                    devtools.open = false;
+                }
+            }, 100);
+            
+            // Console uyarıları
+            window.console.clear();
+            window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+            window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+            window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+            
+            // Ctrl+U engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 85 && e.ctrlKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Debugger trap
+            setInterval(function() {
+                debugger;
+            }, 50);
+            
+            // Ctrl+Shift+C engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 67 && e.ctrlKey && e.shiftKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            var consoleOpen = false;
+            setInterval(function() {
+                if (consoleOpen) {
+                    window.console.clear();
+                    window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                    window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                }
+            }, 100);
+        })();
+        
+        // Orijinal JavaScript kodları
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary/95', 'backdrop-blur-md');
+            } else {
+                navbar.classList.remove('bg-primary/95', 'backdrop-blur-md');
+            }
+        });
+        
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+        
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Close mobile menu when clicking outside
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Cookie Management System
+        class CookieManager {
+            constructor() {
+                this.cookieBanner = document.getElementById('cookieBanner');
+                this.cookieModal = document.getElementById('cookieModal');
+                this.consent = this.getConsent();
+                this.init();
+            }
+
+            init() {
+                if (!this.consent) {
+                    setTimeout(() => this.showBanner(), 1000);
+                } else {
+                    this.loadScripts();
+                }
+                this.bindEvents();
+            }
+
+            bindEvents() {
+                document.getElementById('acceptAllCookies').addEventListener('click', () => this.acceptAll());
+                document.getElementById('rejectAllCookies').addEventListener('click', () => this.rejectAll());
+                document.getElementById('cookieSettings').addEventListener('click', () => this.showModal());
+                document.getElementById('remindLater').addEventListener('click', () => this.remindLater());
+                document.getElementById('closeCookieModal').addEventListener('click', () => this.hideModal());
+                document.getElementById('saveCookieSettings').addEventListener('click', () => this.saveSettings());
+            }
+
+            showBanner() {
+                this.cookieBanner.classList.remove('translate-y-full');
+                this.cookieBanner.classList.add('translate-y-0');
+            }
+
+            hideBanner() {
+                this.cookieBanner.classList.add('translate-y-full');
+                this.cookieBanner.classList.remove('translate-y-0');
+            }
+
+            showModal() {
+                this.hideBanner();
+                this.cookieModal.classList.remove('opacity-0', 'invisible');
+                this.cookieModal.classList.add('opacity-100', 'visible');
+                this.loadCurrentSettings();
+            }
+
+            hideModal() {
+                this.cookieModal.classList.add('opacity-0', 'invisible');
+                this.cookieModal.classList.remove('opacity-100', 'visible');
+            }
+
+            loadCurrentSettings() {
+                const consent = this.getConsent();
+                if (consent) {
+                    document.getElementById('analyticsCookies').checked = consent.analytics;
+                    document.getElementById('marketingCookies').checked = consent.marketing;
+                }
+            }
+
+            acceptAll() {
+                this.setConsent({ necessary: true, analytics: true, marketing: true });
+                this.hideBanner();
+                this.loadScripts();
+            }
+
+            rejectAll() {
+                this.setConsent({ necessary: true, analytics: false, marketing: false });
+                this.hideBanner();
+            }
+
+            remindLater() {
+                this.hideBanner();
+                localStorage.setItem('cookieReminder', Date.now() + (24 * 60 * 60 * 1000));
+            }
+
+            saveSettings() {
+                const analytics = document.getElementById('analyticsCookies').checked;
+                const marketing = document.getElementById('marketingCookies').checked;
+                this.setConsent({ necessary: true, analytics, marketing });
+                this.hideModal();
+                this.loadScripts();
+            }
+
+            setConsent(consent) {
+                localStorage.setItem('cookieConsent', JSON.stringify(consent));
+                localStorage.removeItem('cookieReminder');
+            }
+
+            getConsent() {
+                const consent = localStorage.getItem('cookieConsent');
+                const reminder = localStorage.getItem('cookieReminder');
+                if (reminder && Date.now() < parseInt(reminder)) {
+                    return { reminded: true };
+                }
+                return consent ? JSON.parse(consent) : null;
+            }
+
+            loadScripts() {
+                const consent = this.getConsent();
+                if (!consent) return;
+
+                if (consent.analytics) {
+                    this.loadAnalyticsScripts();
+                }
+                if (consent.marketing) {
+                    this.loadMarketingScripts();
+                }
+
+                document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(script => {
+                    const consentType = script.dataset.consent;
+                    if ((consentType === 'analytics' && consent.analytics) || 
+                        (consentType === 'marketing' && consent.marketing)) {
+                        const newScript = document.createElement('script');
+                        newScript.innerHTML = script.innerHTML;
+                        if (script.src) newScript.src = script.src;
+                        script.parentNode.replaceChild(newScript, script);
+                    }
+                });
+            }
+
+            loadAnalyticsScripts() {
+                if (!window.gtag) {
+                    const script = document.createElement('script');
+                    script.async = true;
+                    script.src = 'https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID';
+                    document.head.appendChild(script);
+                    
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());
+                    gtag('config', 'GA_MEASUREMENT_ID');
+                }
+            }
+
+            loadMarketingScripts() {
+                if (!window.fbq) {
+                    !function(f,b,e,v,n,t,s)
+                    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                    n.queue=[];t=b.createElement(e);t.async=!0;
+                    t.src=v;s=b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t,s)}(window, document,'script',
+                    'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', 'YOUR_PIXEL_ID');
+                    fbq('track', 'PageView');
+                }
+            }
+        }
+
+        new CookieManager();
+        
+    </script>
+</body>
+</html>
+

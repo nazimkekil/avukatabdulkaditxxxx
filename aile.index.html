@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aile Hukuku - Avukat Abdulkadir Boğaz | Kahramanmaraş</title>
+    <meta name="description" content="Aile Hukuku alanında uzman Avukat Abdulkadir Boğaz. Boşanma, velayet, nafaka, kişisel ilişki konularında profesyonel hukuki danışmanlık.">
+    <meta name="keywords" content="aile hukuku, boşanma avukatı, velayet, nafaka, kişisel ilişki, kahramanmaraş aile hukuku avukatı">
+    <meta name="author" content="Avukat Abdulkadir Boğaz">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',      // Siyah
+                        secondary: '#1e3a8a',    // Koyu mavi
+                        accent: '#d4af37',       // Altın sarısı
+                        white: '#ffffff',        // Beyaz
+                        gray: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            200: '#e5e7eb',
+                            300: '#d1d5db',
+                            400: '#9ca3af',
+                            500: '#6b7280',
+                            600: '#4b5563',
+                            700: '#374151',
+                            800: '#1f2937',
+                            900: '#111827'
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Montserrat', 'sans-serif'],
+                        'sans': ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        /* Mobile Menu Styles */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 9999;
+            transition: left 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-menu.active {
+            left: 0;
+        }
+        
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 1rem 0;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu a:hover {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+        }
+        
+        .mobile-menu-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        /* Mobile Menu Button */
+        #mobileMenuButton {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        #mobileMenuButton:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #d4af37;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .desktop-nav {
+                display: none;
+            }
+            
+            #mobileMenuButton {
+                display: block;
+            }
+        }
+        
+        @media (min-width: 1025px) {
+            #mobileMenuButton {
+                display: none;
+            }
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-900 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl lg:text-4xl font-serif font-bold text-white drop-shadow-lg">
+                        Avukat Abdulkadir Boğaz
+                    </h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Anasayfa</a>
+                    <a href="about.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Hakkımda</a>
+                    <a href="ceza.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Ceza Hukuku</a>
+                    <a href="aile.index.html" class="text-accent font-medium">Aile Hukuku</a>
+                    <a href="contact.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">İletişim</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobileMenuButton" class="lg:hidden text-white p-2 hover:bg-white/10 rounded">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="mobile-menu">
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Anasayfa</a>
+            <a href="about.html">Hakkımda</a>
+            <a href="ceza.index.html">Ceza Hukuku</a>
+            <a href="aile.index.html">Aile Hukuku</a>
+            <a href="contact.html">İletişim</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-br from-primary to-accent text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-users text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6">
+                    Aile Hukuku
+                </h1>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Aile hukuku alanında hassas yaklaşımım ve derinlemesine bilgimle, ailelerin en zor dönemlerinde yanlarında oluyorum
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aile Hukuku Açıklaması -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Aile Hukuku Nedir?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+                    Aile hukuku; evlilik, boşanma, velayet, nafaka, mal rejimi ve benzeri konuları düzenleyen hukuk dalıdır. Toplumun en küçük birimi olan ailenin korunması, bireyler arası ilişkilerin yasal zemin içinde sürdürülmesi açısından büyük önem taşır.
+                </p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-primary mb-6">Aile Hukukunun Amacı</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            Aile hukuku, hem bireylerin haklarını korumayı hem de çocukların üstün yararını sağlamayı amaçlar. Bu hukuk dalı, aile içi ilişkilerin adil ve güvenli bir şekilde yürütülmesini sağlar.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-heart text-primary text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary mb-2">Birey Haklarının Korunması</h4>
+                                    <p class="text-gray-600 text-sm">Aile üyelerinin temel hak ve özgürlüklerinin korunması</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-child text-accent text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary mb-2">Çocukların Üstün Yararı</h4>
+                                    <p class="text-gray-600 text-sm">Çocukların psikolojik ve fiziksel iyiliğinin öncelikli olarak gözetilmesi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-primary mb-6">Aile Hukukunda Hangi Konular Ele Alınır?</h3>
+                        <div class="space-y-4">
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Boşanma Davaları</h4>
+                                <p class="text-gray-600 text-sm">Evliliğin sona erdirilmesi süreci, anlaşmalı ya da çekişmeli şekilde gerçekleşebilir.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Velayet ve Çocuk Hakları</h4>
+                                <p class="text-gray-600 text-sm">Boşanma sonrası çocuğun velayetinin kimde kalacağı kararlaştırılır.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-lg">
+                                <h4 class="font-bold text-primary mb-2">Nafaka Talepleri</h4>
+                                <p class="text-gray-600 text-sm">Tedbir, iştirak ve yoksulluk nafakaları olmak üzere farklı nafaka türleri bulunur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Detaylı Konular -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12">
+                <h3 class="text-3xl font-serif font-bold text-primary mb-8 text-center">Aile Hukukunda Dava Türleri</h3>
+                
+                <!-- Dava Türleri Grid -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-file-contract text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Boşanma Davaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Evlilik birliği artık sürdürülemez hale geldiğinde, taraflardan biri veya her ikisi boşanma talebinde bulunur.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Mal paylaşımı</li>
+                                <li>• Nafaka ve tazminat miktarı</li>
+                                <li>• Çocukların velayeti</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-child text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Velayet ve Çocuk Hakları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Boşanmış ebeveynler arasında çocuk kiminle kalacak veya hangi haklara sahip olacaksa bu belirsiz olduğunda.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Çocuğun kimde kalacağı</li>
+                                <li>• Eğitim ve sağlık kararları</li>
+                                <li>• Görüşme hakları</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-money-bill-wave text-accent text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Nafaka Davaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Eşin veya çocuğun ekonomik ihtiyaçlarının karşılanması için.
+                        </p>
+                        <div class="bg-primary/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Yoksulluk nafakası (boşanmış eş için)</li>
+                                <li>• Çocuk nafakası (bakım ve eğitim masrafları)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-home text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Mal Rejimi ve Mal Paylaşımı</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Evlilik süresince edinilen malların adil şekilde paylaşılması gerektiğinde.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Yasal mal rejimi veya sözleşmeli mal rejimi</li>
+                                <li>• Malların kimde kalacağı</li>
+                                <li>• Borç ve alacakların dağılımı</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-shield-alt text-accent text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Aile İçi Şiddet ve Koruma</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Eşler veya aile bireyleri arasında şiddet veya tehdit söz konusu olduğunda.
+                        </p>
+                        <div class="bg-primary/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Uzaklaştırma ve iletişim yasağı</li>
+                                <li>• Konut hakkının korunması</li>
+                                <li>• Şiddet uygulayanın sınırları</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-handshake text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Kişisel İlişkilerin Düzenlenmesi</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Çocuk ve aile bireyleri arasındaki ilişkilerin düzenlenmesi gerektiğinde.
+                        </p>
+                        <div class="bg-accent/20 p-3 rounded-lg">
+                            <p class="text-primary text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Çocuğun kimlerle görüşeceği</li>
+                                <li>• Görüşme sıklığı</li>
+                                <li>• Tatil ve eğitim kararlarına katılım</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Yeni Dava Türleri -->
+                    <div class="p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-baby text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Evlat Edinme Davaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Çocuğun yasal olarak başka bir aileye katılması gerektiğinde.
+                        </p>
+                        <div class="bg-green-100 p-3 rounded-lg">
+                            <p class="text-green-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Evlat edinme izni ve yasal süreç</li>
+                                <li>• Çocuğun üstün yararı gözetilerek karar</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-dna text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Soybağı ve Babalık Davaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Çocuğun yasal babasının kim olduğunun belirlenmesi gerektiğinde.
+                        </p>
+                        <div class="bg-purple-100 p-3 rounded-lg">
+                            <p class="text-purple-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• DNA testi veya diğer kanıtlarla babalık tespiti</li>
+                                <li>• Hak ve yükümlülükler (nafaka, velayet)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-red-50 to-red-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-times-circle text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Evlenmenin İptali ve Geçersiz Sayılması</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Evlilik hukuken geçersiz olduğunda veya iptal edilmesi gerektiğinde.
+                        </p>
+                        <div class="bg-red-100 p-3 rounded-lg">
+                            <p class="text-red-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Rıza olmadan evlilik</li>
+                                <li>• Yasaklı akrabalık durumu</li>
+                                <li>• Sahte belgelerle yapılan evlilik</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-user-shield text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Kısıtlılık ve Koruma Davaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Aile üyesinin akli dengesi veya yasal yeterliliği nedeniyle haklarını korumak gerektiğinde.
+                        </p>
+                        <div class="bg-yellow-100 p-3 rounded-lg">
+                            <p class="text-yellow-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Kısıtlama kararı</li>
+                                <li>• Temsil yetkileri ve hukuki sınırlar</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-coins text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Mal Varlığı ve Borç İlişkileri</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Evlilik süresince eşler arasında mal veya borç paylaşımı konusunda anlaşmazlık olduğunda.
+                        </p>
+                        <div class="bg-indigo-100 p-3 rounded-lg">
+                            <p class="text-indigo-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Borç sorumlulukları</li>
+                                <li>• Mal mülkiyet hakları</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6 bg-gradient-to-br from-teal-50 to-teal-100 rounded-xl hover:shadow-lg transition-all duration-300">
+                        <div class="w-12 h-12 bg-teal-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-handshake text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Aile Anlaşmaları</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Evlilik öncesi sözleşmeler, boşanma protokolleri ve aile içi anlaşmaların hukuki zemine oturtulması gerektiğinde.
+                        </p>
+                        <div class="bg-teal-100 p-3 rounded-lg">
+                            <p class="text-teal-700 text-xs font-semibold mb-2">Belirlenen Konular:</p>
+                            <ul class="text-gray-600 text-xs space-y-1">
+                                <li>• Evlilik öncesi sözleşmeler</li>
+                                <li>• Boşanma protokolleri</li>
+                                <li>• Aile içi anlaşmaların hukuki zemine oturtulması</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Avukatın Rolü -->
+            <div class="bg-gradient-to-r from-accent/10 to-primary/10 p-8 rounded-2xl shadow-xl">
+                <h3 class="text-3xl font-serif font-bold text-primary mb-8 text-center">Aile Hukukunda Avukatın Rolü (Dava Türüne Göre Detaylı)</h3>
+                
+                <!-- Dava Türüne Göre Avukat Rolleri -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-file-contract text-primary text-xl"></i>
+                            </div>
+                        <h4 class="font-bold text-primary mb-3">Boşanma Davalarında Avukatın Rolü</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Çekişmeli veya anlaşmalı boşanma süreçlerinde müvekkilin haklarını korur</li>
+                            <li>• Mal paylaşımı, nafaka, tazminat ve çocuk velayeti konularını hukuki olarak düzenler</li>
+                            <li>• Mahkeme dilekçelerini hazırlar, duruşmalarda savunmayı yürütür</li>
+                        </ul>
+                            </div>
+                    
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-child text-primary text-xl"></i>
+                            </div>
+                        <h4 class="font-bold text-primary mb-3">Velayet ve Çocuk Hakları Davalarında</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Çocuğun üstün yararını gözetir, velayet taleplerini destekler</li>
+                            <li>• Çocuğun bakım, eğitim ve sağlık hakkını korur</li>
+                            <li>• Çocuğun ebeveynle görüşme hakları konusunda düzenlemeler yapar</li>
+                        </ul>
+                            </div>
+                    
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-money-bill-wave text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Nafaka Davalarında Avukatın Rolü</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Çocuk veya eş için doğru miktarda nafaka talebini belirler</li>
+                            <li>• Mahkemeye belgelerle desteklenen talepler sunar</li>
+                            <li>• Nafaka ödemelerinin düzenli takibini sağlar</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-home text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Mal Rejimi ve Mal Paylaşımı Davalarında</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Evlilik süresince edinilen malların paylaşımını yasal çerçevede düzenler</li>
+                            <li>• Borç ve alacakları netleştirir, eşler arasında adil dağılım sağlar</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-shield-alt text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Aile İçi Şiddet ve Koruma Davalarında</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Koruma tedbirlerinin alınması için mahkemeye başvurur</li>
+                            <li>• Uzaklaştırma, iletişim yasağı ve konut hakkı gibi önlemleri sağlar</li>
+                            <li>• Şiddet mağdurunun haklarını savunur</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-baby text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-primary mb-3">Evlat Edinme Davalarında</h4>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li>• Evlat edinme sürecini başlatır ve hukuki belgeleri hazırlar</li>
+                            <li>• Çocuğun üstün yararını koruyarak mahkemeye başvurur</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Neden Avukat Gerekli -->
+                <div class="bg-white p-8 rounded-xl">
+                    <h4 class="text-2xl font-serif font-bold text-primary mb-6 text-center">Neden Aile Hukuku Avukatıyla Çalışmalısınız?</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-heart text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                <h5 class="font-bold text-primary mb-2">Duygusal Yükü Hafifletir</h5>
+                                <p class="text-gray-600 text-sm">Boşanma, velayet gibi süreçlerde tarafların yaşadığı stres ve belirsizlik, profesyonel bir avukatın rehberliği ile azaltılabilir.</p>
+                            </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-shield-alt text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                <h5 class="font-bold text-primary mb-2">Hakların Korunması</h5>
+                                <p class="text-gray-600 text-sm">Mal rejimi, nafaka, velayet gibi konular karmaşıktır. Hatalı adımlar geri dönülemez hak kayıplarına neden olabilir.</p>
+                            </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-child text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                <h5 class="font-bold text-primary mb-2">Çocukların Yararı</h5>
+                                <p class="text-gray-600 text-sm">Özellikle çocukların bulunduğu davalarda, avukatın rolü çocukların psikolojik ve fiziksel iyiliğini gözetmek açısından büyük önem taşır.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <i class="fas fa-balance-scale text-accent mr-3 mt-1 text-xl"></i>
+                                <div>
+                                    <h5 class="font-bold text-primary mb-2">Adil Çözümler</h5>
+                                    <p class="text-gray-600 text-sm">Aile hukuku avukatı, tarafların haklarını koruyarak adil çözümler sunar ve sürecin daha sağlıklı ilerlemesini sağlar.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Aile Hukuku Hizmetlerim
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Boşanma sürecinden velayet davalarına kadar tüm aile hukuku konularında profesyonel danışmanlık
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Divorce -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-accent">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-contract text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Boşanma Davaları</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Anlaşmalı ve çekişmeli boşanma davalarında, 
+                        müvekkillerimin haklarını koruyarak süreci yönetiyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Anlaşmalı boşanma
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Çekişmeli boşanma
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Boşanma protokolü hazırlama
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Custody -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-accent">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-child text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Velayet ve Kişisel İlişki</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Çocukların yüksek yararını gözeterek, 
+                        velayet ve kişisel ilişki düzenlemelerinde etkili çözümler sunuyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Velayet davaları
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Kişisel ilişki düzenlemesi
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Velayet değişikliği
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Alimony -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover-lift border-l-4 border-accent">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-calculator text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-primary mb-4">Nafaka Hesaplaması</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Yoksulluk nafakası, iştirak nafakası ve tedbir nafakası 
+                        konularında adil hesaplamalar yapıyorum.
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Yoksulluk nafakası
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            İştirak nafakası
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Tedbir nafakası
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Law Areas -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Aile Hukuku Alanlarım
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Geniş yelpazede aile hukuku konularında deneyim ve uzmanlık
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-ring text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Evlilik Öncesi</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Evlilik sözleşmesi, nişanlılık, evlilik engelleri</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-heart-broken text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Boşanma</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Anlaşmalı boşanma, çekişmeli boşanma, boşanma sebepleri</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-baby text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Velayet</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Velayet davaları, velayet değişikliği, çocuk yararı</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-hand-holding-usd text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Nafaka</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Yoksulluk nafakası, iştirak nafakası, tedbir nafakası</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-home text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Mal Rejimi</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Mal rejimi seçimi, tasfiye, tazminat davaları</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-shield-alt text-accent text-xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Koruma Tedbirleri</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">6284 sayılı kanun, şiddet önleme, uzaklaştırma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                    Hukuki Başarılar
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Müvekkillerimin haklarını koruduğum önemli aile hukuku davaları
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-accent"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Velayet Başarısı</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Çocuğun yüksek yararını gözeterek, velayet davasında 
+                        müvekkilim lehine karar almayı başardım.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-accent"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Adil Nafaka</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Nafaka hesaplamasında müvekkilimin ekonomik durumunu 
+                        dikkate alarak adil bir miktar belirlenmesini sağladım.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-accent"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Hızlı Boşanma</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Anlaşmalı boşanma sürecinde, tüm evrakları hazırlayarak 
+                        süreci hızlandırdım ve müvekkilimin mağduriyetini önledim.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-check text-accent"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Koruma Tedbiri</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Şiddet mağduru müvekkilim için koruma tedbiri alarak, 
+                        güvenliğini sağladım ve hukuki süreçleri başlattım.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me for Family Law -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mb-6">
+                    Neden Aile Hukuku İçin Beni Seçmelisiniz?
+                </h2>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Aile hukuku alanındaki hassas yaklaşımım ve uzmanlığım
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heart text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Hassas Yaklaşım</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Aile hukuku konularında hassas ve anlayışlı yaklaşım sergileyerek, 
+                        müvekkillerimin duygusal durumlarını göz önünde bulunduruyorum.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-child text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Çocuk Odaklı</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Tüm kararlarda çocuğun yüksek yararını ön planda tutarak, 
+                        en uygun çözümleri üretiyorum.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Barışçıl Çözüm</h3>
+                    <p class="text-white/90 leading-relaxed">
+                        Mümkün olduğunca barışçıl çözümler arayarak, 
+                        tarafların uzlaşmasını sağlamaya çalışıyorum.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-6">
+                Aile Hukuku Danışmanlığı İhtiyacınız mı Var?
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                Hemen iletişime geçin ve hukuki sorunlarınızı çözelim.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="contact.html" class="group bg-accent hover:bg-accent/90 text-primary font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <span>Randevu Al / Bize Ulaşın</span>
+                    <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                </a>
+                <a href="tel:+905532010953" class="group bg-transparent border-2 border-primary hover:border-accent text-primary hover:text-accent font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-phone mr-2 group-hover:scale-110 transition-transform duration-300"></i>
+                    <span>Hemen Ara</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-accent mb-4">Avukat Abdulkadir Boğaz</h3>
+                    <p class="text-white/90 leading-relaxed mb-6">
+                        Kahramanmaraş Barosu'na kayıtlı olarak güven, şeffaflık ve hesap verebilirlik ilkeleriyle 
+                        hukuki danışmanlık hizmeti sunuyorum.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-facebook-f text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-twitter text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdulkadir-bo%C4%9Faz-a0a2bb176/" target="_blank" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-linkedin-in text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-instagram text-accent group-hover:text-primary"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Hızlı Linkler</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-white/90 hover:text-accent transition-colors">Anasayfa</a>
+                        <a href="about.html" class="block text-white/90 hover:text-accent transition-colors">Hakkımda</a>
+                        <a href="ceza.index.html" class="block text-white/90 hover:text-accent transition-colors">Ceza Hukuku</a>
+                        <a href="aile.index.html" class="block text-accent transition-colors">Aile Hukuku</a>
+                        <a href="contact.html" class="block text-white/90 hover:text-accent transition-colors">İletişim</a>
+                    </div>
+                </div>
+                
+                <!-- Practice Areas -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Uzmanlık Alanları</h4>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-gavel text-accent mr-2"></i>
+                            <span>Ceza Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-heart text-accent mr-2"></i>
+                            <span>Aile Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-comments text-accent mr-2"></i>
+                            <span>Hukuki Danışmanlık</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-file-contract text-accent mr-2"></i>
+                            <span>Sözleşme Hazırlama</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">İletişim</h4>
+                    <div class="space-y-2">
+                        <a href="tel:05532010953" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-phone text-accent mr-2"></i>
+                            <span>0553 201 09 53</span>
+                        </a>
+                        <a href="mailto:abdulkadirbgz@gmail.com" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-envelope text-accent mr-2"></i>
+                            <span>abdulkadirbgz@gmail.com</span>
+                        </a>
+                        <a href="https://www.google.com/maps/place/MECELLE+HUKUK+B%C3%9CROSU/@37.5994061,36.8368731,17z/data=!3m1!4b1!4m6!3m5!1s0x152ddba54bf554c1:0x5df2a7a46070bc53!8m2!3d37.5994061!4d36.8368731!16s%2Fg%2F11hc_8f1z1?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-map-marker-alt text-accent mr-2"></i>
+                            <span>Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv.<br>
+                            Soylu Sitesi A Blok Kat: -1 Daire: 5<br>
+                            46050 Onikişubat / Kahramanmaraş</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-8 pt-8 text-center">
+                <p class="text-white/70">&copy; 2025 Avukat Abdulkadir Boğaz. Tüm hakları saklıdır.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="privacy.html" class="text-white/70 hover:text-accent transition-colors">Gizlilik Sözleşmesi</a>
+                    <a href="sss.html" class="text-white/70 hover:text-accent transition-colors">SSS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905532010953?text=Merhaba%20Av.%20Abdulkadir%20Bogaz%2C%20aile%20hukuku%20danismanligi%20almak%20istiyorum" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cookie Banner -->
+    <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-accent shadow-2xl z-50 transform translate-y-full transition-transform duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-cookie-bite text-accent text-2xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Çerez Kullanımı</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Web sitemizde size en iyi deneyimi sunabilmek için çerezler kullanıyoruz. 
+                        <a href="cookie-policy.html" class="text-accent hover:underline font-medium">Çerez politikamızı</a> 
+                        inceleyebilir ve tercihlerinizi yönetebilirsiniz.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 lg:gap-3">
+                    <button id="acceptAllCookies" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-check mr-1"></i>Kabul Et
+                    </button>
+                    <button id="rejectAllCookies" class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-times mr-1"></i>Reddet
+                    </button>
+                    <button id="cookieSettings" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-cog mr-1"></i>Ayarlar
+                    </button>
+                    <button id="remindLater" class="bg-gray-100 hover:bg-gray-200 text-gray-600 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-clock mr-1"></i>Daha Sonra
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Settings Modal -->
+    <div id="cookieModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-serif font-bold text-primary">
+                            <i class="fas fa-cog text-accent mr-2"></i>Çerez Ayarları
+                        </h2>
+                        <button id="closeCookieModal" class="text-gray-400 hover:text-gray-600 text-2xl">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Zorunlu Çerezler -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Zorunlu Çerezler</h3>
+                                    <p class="text-sm text-gray-600">Web sitesinin temel işlevleri için gerekli</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="necessaryCookies" checked disabled class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="necessaryCookies" class="ml-2 text-sm text-gray-600">Zorunlu</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler web sitesinin düzgün çalışması için gereklidir ve devre dışı bırakılamaz.
+                            </p>
+                        </div>
+
+                        <!-- Analitik Çerezler -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Analitik Çerezler</h3>
+                                    <p class="text-sm text-gray-600">Web sitesi kullanımını analiz etmek için</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="analyticsCookies" class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="analyticsCookies" class="ml-2 text-sm text-gray-600">İzin Ver</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler, web sitesinin nasıl kullanıldığını anlamamıza yardımcı olur.
+                            </p>
+                        </div>
+
+                        <!-- Pazarlama Çerezleri -->
+                        <div class="border border-gray-200 rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <div>
+                                    <h3 class="text-lg font-semibold text-primary">Pazarlama Çerezleri</h3>
+                                    <p class="text-sm text-gray-600">Kişiselleştirilmiş reklamlar için</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="marketingCookies" class="w-4 h-4 text-accent bg-gray-100 border-gray-300 rounded focus:ring-accent">
+                                    <label for="marketingCookies" class="ml-2 text-sm text-gray-600">İzin Ver</label>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">
+                                Bu çerezler, size daha alakalı reklamlar göstermek için kullanılır.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 mt-8">
+                        <button id="saveCookieSettings" class="flex-1 bg-accent hover:bg-accent/90 text-primary font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                            <i class="fas fa-save mr-2"></i>Ayarları Kaydet
+                        </button>
+                        <button id="acceptAllModal" class="flex-1 bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                            <i class="fas fa-check mr-2"></i>Tümünü Kabul Et
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Security Code
+        (function(){
+            'use strict';
+            
+            // F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S, Ctrl+A, Ctrl+P, Ctrl+Shift+C, Ctrl+Shift+J, Ctrl+Shift+K engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 123 || // F12
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 73) || // Ctrl+Shift+I
+                    (e.ctrlKey && e.keyCode === 85) || // Ctrl+U
+                    (e.ctrlKey && e.keyCode === 83) || // Ctrl+S
+                    (e.ctrlKey && e.keyCode === 65) || // Ctrl+A
+                    (e.ctrlKey && e.keyCode === 80) || // Ctrl+P
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 67) || // Ctrl+Shift+C
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 74) || // Ctrl+Shift+J
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 75)) { // Ctrl+Shift+K
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Sağ tık engelleme
+            document.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Metin seçimi engelleme
+            document.addEventListener('selectstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Sürükleme engelleme
+            document.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Developer tools detection
+            var devtools = {open: false, orientation: null};
+            var threshold = 160;
+            
+            setInterval(function() {
+                if (window.outerHeight - window.innerHeight > threshold || 
+                    window.outerWidth - window.innerWidth > threshold) {
+                    if (!devtools.open) {
+                        devtools.open = true;
+                        window.console.clear();
+                        window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                        window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                        window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+                        document.body.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;background:#000;color:#fff;font-size:24px;text-align:center;">Bu siteyi hacklemeye çalışıyorsun!<br>Lütfen sayfayı yenile ve normal şekilde kullan.</div>';
+                    }
+                } else {
+                    devtools.open = false;
+                }
+            }, 100);
+            
+            // Console uyarıları
+            window.console.clear();
+            window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+            window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+            window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+            
+            // Ctrl+U engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 85 && e.ctrlKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Debugger trap
+            setInterval(function() {
+                debugger;
+            }, 50);
+            
+            // Ctrl+Shift+C engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 67 && e.ctrlKey && e.shiftKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            var consoleOpen = false;
+            setInterval(function() {
+                if (consoleOpen) {
+                    window.console.clear();
+                    window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                    window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                }
+            }, 100);
+        })();
+        
+        // Orijinal JavaScript kodları
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary/95', 'backdrop-blur-md');
+            } else {
+                navbar.classList.remove('bg-primary/95', 'backdrop-blur-md');
+            }
+        });
+        
+        if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+        
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Close mobile menu when clicking outside
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Cookie Management System
+        class CookieManager {
+            constructor() {
+                this.cookieBanner = document.getElementById('cookieBanner');
+                this.cookieModal = document.getElementById('cookieModal');
+                this.consent = this.getConsent();
+                this.init();
+            }
+
+            init() {
+                if (!this.consent) {
+                    setTimeout(() => this.showBanner(), 1000);
+                } else {
+                    this.loadScripts();
+                }
+                this.bindEvents();
+            }
+
+            bindEvents() {
+                document.getElementById('acceptAllCookies').addEventListener('click', () => this.acceptAll());
+                document.getElementById('rejectAllCookies').addEventListener('click', () => this.rejectAll());
+                document.getElementById('cookieSettings').addEventListener('click', () => this.showModal());
+                document.getElementById('remindLater').addEventListener('click', () => this.remindLater());
+                document.getElementById('closeCookieModal').addEventListener('click', () => this.hideModal());
+                document.getElementById('saveCookieSettings').addEventListener('click', () => this.saveSettings());
+            }
+
+            showBanner() {
+                this.cookieBanner.classList.remove('translate-y-full');
+                this.cookieBanner.classList.add('translate-y-0');
+            }
+
+            hideBanner() {
+                this.cookieBanner.classList.add('translate-y-full');
+                this.cookieBanner.classList.remove('translate-y-0');
+            }
+
+            showModal() {
+                this.hideBanner();
+                this.cookieModal.classList.remove('opacity-0', 'invisible');
+                this.cookieModal.classList.add('opacity-100', 'visible');
+                this.loadCurrentSettings();
+            }
+
+            hideModal() {
+                this.cookieModal.classList.add('opacity-0', 'invisible');
+                this.cookieModal.classList.remove('opacity-100', 'visible');
+            }
+
+            loadCurrentSettings() {
+                const consent = this.getConsent();
+                if (consent) {
+                    document.getElementById('analyticsCookies').checked = consent.analytics;
+                    document.getElementById('marketingCookies').checked = consent.marketing;
+                }
+            }
+
+            acceptAll() {
+                this.setConsent({ necessary: true, analytics: true, marketing: true });
+                this.hideBanner();
+                this.loadScripts();
+            }
+
+            rejectAll() {
+                this.setConsent({ necessary: true, analytics: false, marketing: false });
+                this.hideBanner();
+            }
+
+            remindLater() {
+                this.hideBanner();
+                localStorage.setItem('cookieReminder', Date.now() + (24 * 60 * 60 * 1000));
+            }
+
+            saveSettings() {
+                const analytics = document.getElementById('analyticsCookies').checked;
+                const marketing = document.getElementById('marketingCookies').checked;
+                this.setConsent({ necessary: true, analytics, marketing });
+                this.hideModal();
+                this.loadScripts();
+            }
+
+            setConsent(consent) {
+                localStorage.setItem('cookieConsent', JSON.stringify(consent));
+                localStorage.removeItem('cookieReminder');
+            }
+
+            getConsent() {
+                const consent = localStorage.getItem('cookieConsent');
+                const reminder = localStorage.getItem('cookieReminder');
+                if (reminder && Date.now() < parseInt(reminder)) {
+                    return { reminded: true };
+                }
+                return consent ? JSON.parse(consent) : null;
+            }
+
+            loadScripts() {
+                const consent = this.getConsent();
+                if (!consent) return;
+
+                if (consent.analytics) {
+                    this.loadAnalyticsScripts();
+                }
+                if (consent.marketing) {
+                    this.loadMarketingScripts();
+                }
+
+                document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(script => {
+                    const consentType = script.dataset.consent;
+                    if ((consentType === 'analytics' && consent.analytics) || 
+                        (consentType === 'marketing' && consent.marketing)) {
+                        const newScript = document.createElement('script');
+                        newScript.innerHTML = script.innerHTML;
+                        if (script.src) newScript.src = script.src;
+                        script.parentNode.replaceChild(newScript, script);
+                    }
+                });
+            }
+
+            loadAnalyticsScripts() {
+                if (!window.gtag) {
+                    const script = document.createElement('script');
+                    script.async = true;
+                    script.src = 'https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID';
+                    document.head.appendChild(script);
+                    
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());
+                    gtag('config', 'GA_MEASUREMENT_ID');
+                }
+            }
+
+            loadMarketingScripts() {
+                if (!window.fbq) {
+                    !function(f,b,e,v,n,t,s)
+                    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                    n.queue=[];t=b.createElement(e);t.async=!0;
+                    t.src=v;s=b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t,s)}(window, document,'script',
+                    'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', 'YOUR_PIXEL_ID');
+                    fbq('track', 'PageView');
+                }
+            }
+        }
+
+        new CookieManager();
+        
+    </script>
+</body>
+</html>
+

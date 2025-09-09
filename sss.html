@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSS - Avukat Abdulkadir Boğaz | Kahramanmaraş</title>
+    <meta name="description" content="Avukat Abdulkadir Boğaz ile ilgili sıkça sorulan sorular. Hukuki danışmanlık, ücretler, süreçler hakkında detaylı bilgiler.">
+    <meta name="keywords" content="avukat sss, hukuki danışmanlık sıkça sorulan sorular, avukat ücretleri">
+    <meta name="author" content="Avukat Abdulkadir Boğaz">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',      // Siyah
+                        secondary: '#1e3a8a',    // Koyu mavi
+                        accent: '#d4af37',       // Altın sarısı
+                        white: '#ffffff',        // Beyaz
+                        gray: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            200: '#e5e7eb',
+                            300: '#d1d5db',
+                            400: '#9ca3af',
+                            500: '#6b7280',
+                            600: '#4b5563',
+                            700: '#374151',
+                            800: '#1f2937',
+                            900: '#111827'
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Montserrat', 'sans-serif'],
+                        'sans': ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        /* Mobile Menu Styles */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 9999;
+            transition: left 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-menu.active {
+            left: 0;
+        }
+        
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 1rem 0;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu a:hover {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+        }
+        
+        .mobile-menu-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        /* Mobile Menu Button */
+        #mobileMenuButton {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        #mobileMenuButton:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #d4af37;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .desktop-nav {
+                display: none;
+            }
+            
+            #mobileMenuButton {
+                display: block;
+            }
+        }
+        
+        @media (min-width: 1025px) {
+            #mobileMenuButton {
+                display: none;
+            }
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* Arama ve Filtreleme Stilleri */
+        .filter-btn {
+            padding: 8px 16px;
+            border: 2px solid #e5e7eb;
+            background: white;
+            color: #6b7280;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .filter-btn:hover {
+            border-color: #f59e0b;
+            color: #f59e0b;
+            background: #fef3c7;
+        }
+        
+        .filter-btn.active {
+            background: #f59e0b;
+            border-color: #f59e0b;
+            color: white;
+        }
+        
+        .accordion-item.hidden {
+            display: none;
+        }
+        
+        .search-highlight {
+            background-color: #fef3c7;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        
+        .accordion-item {
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .accordion-item:last-child {
+            border-bottom: none;
+        }
+        
+        .accordion-header {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .accordion-header:hover {
+            background-color: #f9fafb;
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .accordion-content.active {
+            max-height: 500px;
+        }
+        
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .accordion-icon.rotated {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-900 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl lg:text-4xl font-serif font-bold text-white drop-shadow-lg">
+                        Avukat Abdulkadir Boğaz
+                    </h1>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Anasayfa</a>
+                    <a href="about.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Hakkımda</a>
+                    <a href="ceza.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Ceza Hukuku</a>
+                    <a href="aile.index.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">Aile Hukuku</a>
+                    <a href="contact.html" class="text-white hover:text-accent transition-colors duration-300 font-medium">İletişim</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobileMenuButton" class="lg:hidden text-white p-2 hover:bg-white/10 rounded">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="mobile-menu">
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Anasayfa</a>
+            <a href="about.html">Hakkımda</a>
+            <a href="ceza.index.html">Ceza Hukuku</a>
+            <a href="aile.index.html">Aile Hukuku</a>
+            <a href="contact.html">İletişim</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-br from-primary to-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-question-circle text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6">
+                    Sıkça Sorulan Sorular
+                </h1>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto">
+                    Hukuki danışmanlık hizmetlerim hakkında merak ettiğiniz soruların cevapları
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Arama ve Filtreleme -->
+            <div class="mb-12">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-serif font-bold text-primary mb-4">Sıkça Sorulan Sorular</h2>
+                    <p class="text-gray-600">Aradığınız soruyu bulmak için arama yapabilir veya kategoriye göre filtreleyebilirsiniz</p>
+                </div>
+                
+                <!-- Arama Kutusu -->
+                <div class="mb-6">
+                    <div class="relative">
+                        <input type="text" id="searchInput" placeholder="Sorunuzu arayın..." 
+                               class="w-full px-4 py-3 pl-12 pr-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent">
+                        <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                    </div>
+                </div>
+                
+                <!-- Kategori Filtreleri -->
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <button class="filter-btn active" data-category="all">Tümü</button>
+                    <button class="filter-btn" data-category="boşanma">Boşanma</button>
+                    <button class="filter-btn" data-category="ceza">Ceza Hukuku</button>
+                    <button class="filter-btn" data-category="velayet">Velayet</button>
+                    <button class="filter-btn" data-category="nafaka">Nafaka</button>
+                    <button class="filter-btn" data-category="mal">Mal Rejimi</button>
+                    <button class="filter-btn" data-category="genel">Genel</button>
+                </div>
+            </div>
+            
+            <div class="space-y-4" id="faqContainer">
+
+                <!-- FAQ Item 1 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="boşanma">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Boşanma süreci ne kadar sürer?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Boşanma süresi, davanın türüne göre değişiklik gösterir. Anlaşmalı boşanma genellikle 
+                                2-3 ay içinde sonuçlanırken, çekişmeli boşanma davaları 6 ay ile 2 yıl arasında sürebilir. 
+                                Süreç, tarafların anlaşma durumu, çocuk sayısı ve mal rejimi gibi faktörlere bağlıdır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Ceza davasında haklarımız neler?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Ceza davasında savunma hakkı, susma hakkı, avukat yardımından yararlanma hakkı, 
+                                delil toplama hakkı ve adil yargılanma hakkı gibi temel haklarınız bulunmaktadır. 
+                                Bu haklarınızı en etkili şekilde kullanmanız için size rehberlik ederim.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="velayet">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Velayet nasıl belirlenir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Velayet, çocuğun yüksek yararı gözetilerek belirlenir. Mahkeme, ebeveynlerin 
+                                çocuğa bakma kapasitesi, çocukla olan ilişkisi, ekonomik durumu ve çocuğun 
+                                görüşünü dikkate alarak karar verir. 12 yaşını dolduran çocukların görüşü alınır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="nafaka">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Nafaka miktarı nasıl hesaplanır?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Nafaka miktarı, tarafların ekonomik durumu, yaşam standardı, çocuk sayısı ve 
+                                ihtiyaçlar göz önünde bulundurularak hesaplanır. Mahkeme, somut olayın özelliklerine 
+                                göre adil bir miktar belirler. Nafaka, düzenli olarak ödenmeli ve enflasyona göre artırılabilir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Hangi belgeleri hazırlamalıyım?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Hukuki süreç türüne göre gerekli belgeler değişir. Genel olarak kimlik belgesi, 
+                                ikametgah, gelir belgesi, tapu, ruhsat gibi belgeler gerekebilir. İlk görüşmede 
+                                size hangi belgelerin gerekli olduğunu detaylı olarak açıklarım.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Dava sürecinde ne kadar sık görüşürüz?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Dava sürecinde düzenli iletişim halinde oluruz. Önemli gelişmeler olduğunda 
+                                sizi bilgilendiririm ve gerektiğinde yüz yüze görüşme yaparız. Ayrıca telefon 
+                                ve WhatsApp üzerinden ulaşabilirsiniz.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Ücretlendirme nasıl yapılır?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Ücretlendirme, davanın karmaşıklığı, süresi ve gerektirdiği iş yüküne göre belirlenir. 
+                                Şeffaf bir ücretlendirme politikası uygularım ve tüm masrafları önceden açıklarım. 
+                                Ödeme planı konusunda esnek davranabilirim.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 8 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Acil durumlarda nasıl ulaşabilirim?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Acil durumlarda telefon ve WhatsApp üzerinden ulaşabilirsiniz. Tutuklama, 
+                                gözaltı gibi acil durumlarda mümkün olan en kısa sürede yanınızda olurum. 
+                                Acil durum numaram: +90 553 201 09 53
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 9 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Hangi şehirlerde hizmet veriyorsunuz?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Ana ofisim Kahramanmaraş'ta bulunmaktadır. Türkiye genelinde online danışmanlık 
+                                hizmeti veriyorum. Yüz yüze görüşme için Kahramanmaraş'a gelebilir veya 
+                                online görüşme talep edebilirsiniz.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 10 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="mal">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Mal rejimi nedir ve nasıl belirlenir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Mal rejimi, evlilik süresince edinilen malların nasıl paylaşılacağını belirleyen hukuki düzendir. 
+                                Yasal mal rejimi "edinilmiş mallara katılma" rejimidir. Eşler, evlilik öncesi veya sonrası 
+                                sözleşme ile farklı bir rejim seçebilirler.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 11 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="boşanma">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Anlaşmalı boşanma ile çekişmeli boşanma arasındaki fark nedir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Anlaşmalı boşanmada eşler, boşanma ve tüm sonuçları konusunda anlaşmışlardır. 
+                                Çekişmeli boşanmada ise eşler arasında anlaşmazlık vardır ve mahkeme karar verir. 
+                                Anlaşmalı boşanma daha hızlı ve ekonomiktir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 12 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Tutuklama nedir ve ne kadar sürebilir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Tutuklama, suç şüphesi altındaki kişinin özgürlüğünün kısıtlanmasıdır. 
+                                Genellikle 1 yıl sürebilir, ancak ağır suçlarda bu süre uzayabilir. 
+                                Tutuklama kararına itiraz edilebilir ve avukat yardımı alınabilir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 13 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="velayet">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Çocuğun görüşme hakkı nasıl düzenlenir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Velayeti olmayan ebeveynin çocukla görüşme hakkı vardır. Görüşme sıklığı ve şekli, 
+                                çocuğun yaşı ve durumuna göre belirlenir. Mahkeme, çocuğun yüksek yararını gözeterek 
+                                uygun bir düzenleme yapar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 14 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="nafaka">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Nafaka ödemeyen kişiye ne yapılabilir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Nafaka ödemeyen kişiye icra takibi başlatılabilir. Maaşına haciz konulabilir, 
+                                mal varlığına el konulabilir veya hapis cezası verilebilir. Nafaka borcu, 
+                                zamanaşımına uğramaz ve faizle birlikte tahsil edilir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 15 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Suç duyurusunda bulunmak için ne yapmalıyım?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Suç duyurusu için en yakın savcılığa başvurabilir veya polis karakoluna gidebilirsiniz. 
+                                Yazılı veya sözlü olarak şikayetinizi yapabilirsiniz. Delilleri toplayın ve 
+                                mümkünse avukat yardımı alın.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 16 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="boşanma">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Boşanma sonrası soyadı değişikliği nasıl yapılır?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Boşanma sonrası kadın, evlilik öncesi soyadına dönebilir veya evlilik soyadını 
+                                kullanmaya devam edebilir. Bu tercih, boşanma kararında belirtilir. 
+                                Daha sonra nüfus müdürlüğüne başvurarak değişiklik yapılabilir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 17 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="mal">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Evlilik öncesi sözleşme yapılabilir mi?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Evet, evlilik öncesi mal rejimi sözleşmesi yapılabilir. Bu sözleşme ile 
+                                eşler, evlilik süresince hangi mal rejiminin uygulanacağını belirleyebilirler. 
+                                Sözleşme, noter huzurunda yapılmalıdır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 18 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Hukuki danışmanlık ücreti ne kadar?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Hukuki danışmanlık ücreti, konunun karmaşıklığına ve süresine göre değişir. 
+                                Detaylı ücret bilgisi için iletişime geçebilirsiniz. 
+                                Ödeme planı konusunda esnek davranabilirim.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 19 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Gözaltı süresi ne kadar?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Gözaltı süresi genellikle 24 saattir. Ağır suçlarda bu süre 48 saate çıkarılabilir. 
+                                Gözaltı süresinde avukat hakkınız vardır ve bu hakkınızı kullanmanızı öneririm.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 20 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="boşanma">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Boşanma için hangi şartlar gerekli?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Boşanma için evliliğin geçerli olması ve boşanma sebeplerinin bulunması gerekir. 
+                                Anlaşmalı boşanmada eşlerin anlaşması yeterlidir. Çekişmeli boşanmada ise 
+                                evlilik birliğinin temelinden sarsılması gerekir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 21 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="velayet">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Velayet değişikliği mümkün mü?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Evet, velayet değişikliği mümkündür. Çocuğun yüksek yararı gerektiriyorsa 
+                                ve koşullar değişmişse mahkeme velayeti değiştirebilir. Bu durumda yeni bir 
+                                dava açılması gerekir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 22 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="nafaka">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Nafaka ne zaman biter?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Çocuk nafakası çocuğun 18 yaşını doldurması veya kendi geçimini sağlaması ile biter. 
+                                Yoksulluk nafakası ise alan kişinin evlenmesi, ölmesi veya ekonomik durumunun 
+                                düzelmesi ile sona erer.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 23 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Suç duyurusu nasıl geri alınır?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Suç duyurusu geri alınabilir, ancak bu durumda dava düşer. Geri alma işlemi 
+                                savcılığa yazılı olarak yapılır. Ancak bazı suçlarda geri alma mümkün değildir 
+                                ve dava devam eder.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 24 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="mal">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Evlilik öncesi mal varlığı paylaşılır mı?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Hayır, evlilik öncesi mal varlığı paylaşılmaz. Sadece evlilik süresince 
+                                edinilen mallar mal rejimi hükümlerine göre paylaşılır. Evlilik öncesi mallar 
+                                kişisel mal olarak kalır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 25 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Online görüşme yapabilir miyiz?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Evet, online görüşme yapabiliriz. WhatsApp, Zoom veya telefon üzerinden 
+                                görüşme yapabiliriz. Online görüşme de yüz yüze görüşme kadar etkilidir 
+                                ve aynı hizmeti alırsınız.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 26 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="ceza">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Beraat kararı ne anlama gelir?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Beraat kararı, sanığın suçsuz olduğunun tespit edildiği anlamına gelir. 
+                                Bu durumda sanık serbest bırakılır ve suçlu sayılmaz. Beraat kararına 
+                                karşı temyiz edilemez.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 27 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="boşanma">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Boşanma sonrası çocuk nafakası ne kadar?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Çocuk nafakası miktarı, tarafların ekonomik durumu, çocuğun ihtiyaçları 
+                                ve yaşam standardına göre belirlenir. Genellikle asgari ücretin %20-30'u 
+                                arasında olur, ancak duruma göre değişebilir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 28 -->
+                <div class="accordion-item bg-white rounded-lg shadow-lg overflow-hidden" data-category="genel">
+                    <div class="accordion-header p-6 flex justify-between items-center">
+                        <h3 class="text-lg font-semibold text-primary">Hukuki süreç ne kadar sürer?</h3>
+                        <i class="fas fa-chevron-down accordion-icon text-accent"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6">
+                            <p class="text-gray-600 leading-relaxed">
+                                Hukuki süreç, davanın türüne ve karmaşıklığına göre değişir. Basit davalar 
+                                2-3 ay sürerken, karmaşık davalar 1-2 yıl sürebilir. Süreç hakkında 
+                                detaylı bilgi için görüşme yapabiliriz.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-serif font-bold mb-6">
+                Sorunuz mu Var?
+            </h2>
+            <p class="text-xl text-white/90 mb-12 max-w-3xl mx-auto">
+                Aradığınız cevabı bulamadıysanız, benimle iletişime geçin. Size yardımcı olmaktan mutluluk duyarım.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="contact.html" class="group bg-accent hover:bg-accent/90 text-primary font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <span>İletişime Geçin</span>
+                    <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                </a>
+                <a href="tel:+905532010953" class="group bg-transparent border-2 border-white hover:border-accent text-white hover:text-accent font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-phone mr-2 group-hover:scale-110 transition-transform duration-300"></i>
+                    <span>Hemen Ara</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-accent mb-4">Avukat Abdulkadir Boğaz</h3>
+                    <p class="text-white/90 leading-relaxed mb-6">
+                        Kahramanmaraş Barosu'na kayıtlı olarak güven, şeffaflık ve hesap verebilirlik ilkeleriyle 
+                        hukuki danışmanlık hizmeti sunuyorum.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-facebook-f text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-twitter text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdulkadir-bo%C4%9Faz-a0a2bb176/" target="_blank" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-linkedin-in text-accent group-hover:text-primary"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent/20 hover:bg-accent rounded-lg flex items-center justify-center transition-colors group">
+                            <i class="fab fa-instagram text-accent group-hover:text-primary"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Hızlı Linkler</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-white/90 hover:text-accent transition-colors">Anasayfa</a>
+                        <a href="about.html" class="block text-white/90 hover:text-accent transition-colors">Hakkımda</a>
+                        <a href="ceza.index.html" class="block text-white/90 hover:text-accent transition-colors">Ceza Hukuku</a>
+                        <a href="aile.index.html" class="block text-white/90 hover:text-accent transition-colors">Aile Hukuku</a>
+                        <a href="contact.html" class="block text-white/90 hover:text-accent transition-colors">İletişim</a>
+                    </div>
+                </div>
+                
+                <!-- Practice Areas -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Uzmanlık Alanları</h4>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-gavel text-accent mr-2"></i>
+                            <span>Ceza Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-heart text-accent mr-2"></i>
+                            <span>Aile Hukuku</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-comments text-accent mr-2"></i>
+                            <span>Hukuki Danışmanlık</span>
+                        </div>
+                        <div class="flex items-center text-white/90">
+                            <i class="fas fa-file-contract text-accent mr-2"></i>
+                            <span>Sözleşme Hazırlama</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">İletişim</h4>
+                    <div class="space-y-2">
+                        <a href="tel:05532010953" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-phone text-accent mr-2"></i>
+                            <span>0553 201 09 53</span>
+                        </a>
+                        <a href="mailto:abdulkadirbgz@gmail.com" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-envelope text-accent mr-2"></i>
+                            <span>abdulkadirbgz@gmail.com</span>
+                        </a>
+                        <a href="https://www.google.com/maps/place/MECELLE+HUKUK+B%C3%9CROSU/@37.5994061,36.8368731,17z/data=!3m1!4b1!4m6!3m5!1s0x152ddba54bf554c1:0x5df2a7a46070bc53!8m2!3d37.5994061!4d36.8368731!16s%2Fg%2F11hc_8f1z1?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex items-center text-white/90 hover:text-accent transition-colors cursor-pointer">
+                            <i class="fas fa-map-marker-alt text-accent mr-2"></i>
+                            <span>Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv.<br>
+                            Soylu Sitesi A Blok Kat: -1 Daire: 5<br>
+                            46050 Onikişubat / Kahramanmaraş</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-8 pt-8 text-center">
+                <p class="text-white/70">&copy; 2025 Avukat Abdulkadir Boğaz. Tüm hakları saklıdır.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="privacy.html" class="text-white/70 hover:text-accent transition-colors">Gizlilik Sözleşmesi</a>
+                    <a href="sss.html" class="text-accent transition-colors">SSS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-accent shadow-2xl z-50 transform translate-y-full transition-transform duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-cookie-bite text-accent text-2xl mr-3"></i>
+                        <h3 class="text-lg font-semibold text-primary">Çerez Kullanımı</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Web sitemizde size en iyi deneyimi sunabilmek için çerezler kullanıyoruz. 
+                        <a href="cookie-policy.html" class="text-accent hover:underline font-medium">Çerez politikamızı</a> 
+                        inceleyebilir ve tercihlerinizi yönetebilirsiniz.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 lg:gap-3">
+                    <button id="acceptAllCookies" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-check mr-1"></i>Kabul Et
+                    </button>
+                    <button id="rejectAllCookies" class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-times mr-1"></i>Reddet
+                    </button>
+                    <button id="cookieSettings" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-cog mr-1"></i>Ayarlar
+                    </button>
+                    <button id="remindLater" class="bg-gray-100 hover:bg-gray-200 text-gray-600 font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-200">
+                        <i class="fas fa-clock mr-1"></i>Daha Sonra
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Settings Modal -->
+    <div id="cookieModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-[60] opacity-0 invisible transition-all duration-300">
+        <div class="bg-white rounded-lg shadow-xl max-w-md w-full p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-semibold text-primary">Çerez Ayarları</h3>
+                <button id="closeCookieModal" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <p class="text-gray-600 text-sm mb-4">
+                Web sitemizde kullanılan çerez türlerini buradan yönetebilirsiniz.
+            </p>
+            <div class="space-y-4 mb-6">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Zorunlu Çerezler</label>
+                        <p class="text-xs text-gray-500">Web sitesinin çalışması için gereklidir.</p>
+                    </div>
+                    <input type="checkbox" checked disabled class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Analitik Çerezler</label>
+                        <p class="text-xs text-gray-500">Site performansını anlamamıza yardımcı olur.</p>
+                    </div>
+                    <input type="checkbox" id="analyticsCookies" class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <label class="font-medium text-gray-800">Pazarlama Çerezleri</label>
+                        <p class="text-xs text-gray-500">Size özel reklamlar sunmak için kullanılır.</p>
+                    </div>
+                    <input type="checkbox" id="marketingCookies" class="form-checkbox h-4 w-4 text-accent rounded">
+                </div>
+            </div>
+            <div class="flex justify-end gap-3">
+                <button id="saveCookieSettings" class="bg-accent hover:bg-accent/90 text-primary font-semibold px-5 py-2 rounded-lg text-sm transition-colors duration-200">
+                    <i class="fas fa-save mr-1"></i>Ayarları Kaydet
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905532010953?text=Merhaba%20Av.%20Abdulkadir%20Bogaz%2C%20hukuki%20danismanlik%20almak%20istiyorum" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Security Code
+        (function(){
+            'use strict';
+            
+            // F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S, Ctrl+A, Ctrl+P, Ctrl+Shift+C, Ctrl+Shift+J, Ctrl+Shift+K engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 123 || // F12
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 73) || // Ctrl+Shift+I
+                    (e.ctrlKey && e.keyCode === 85) || // Ctrl+U
+                    (e.ctrlKey && e.keyCode === 83) || // Ctrl+S
+                    (e.ctrlKey && e.keyCode === 65) || // Ctrl+A
+                    (e.ctrlKey && e.keyCode === 80) || // Ctrl+P
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 67) || // Ctrl+Shift+C
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 74) || // Ctrl+Shift+J
+                    (e.ctrlKey && e.shiftKey && e.keyCode === 75)) { // Ctrl+Shift+K
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Sağ tık engelleme
+            document.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Metin seçimi engelleme
+            document.addEventListener('selectstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Sürükleme engelleme
+            document.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+                return false;
+            });
+            
+            // Developer tools detection
+            var devtools = {open: false, orientation: null};
+            var threshold = 160;
+            
+            setInterval(function() {
+                if (window.outerHeight - window.innerHeight > threshold || 
+                    window.outerWidth - window.innerWidth > threshold) {
+                    if (!devtools.open) {
+                        devtools.open = true;
+                        window.console.clear();
+                        window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                        window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                        window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+                        document.body.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;background:#000;color:#fff;font-size:24px;text-align:center;">Bu siteyi hacklemeye çalışıyorsun!<br>Lütfen sayfayı yenile ve normal şekilde kullan.</div>';
+                    }
+                } else {
+                    devtools.open = false;
+                }
+            }, 100);
+            
+            // Console uyarıları
+            window.console.clear();
+            window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+            window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+            window.console.log('%cBu bir tarayıcı özelliği değil, bir hile!', 'color: red; font-size: 16px;');
+            
+            // Ctrl+U engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 85 && e.ctrlKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // Debugger trap
+            setInterval(function() {
+                debugger;
+            }, 50);
+            
+            // Ctrl+Shift+C engelleme
+            document.addEventListener('keydown', function(e) {
+                if (e.keyCode === 67 && e.ctrlKey && e.shiftKey) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            var consoleOpen = false;
+            setInterval(function() {
+                if (consoleOpen) {
+                    window.console.clear();
+                    window.console.log('%cDURDUR!', 'color: red; font-size: 50px; font-weight: bold;');
+                    window.console.log('%cBu siteyi hacklemeye çalışıyorsun!', 'color: red; font-size: 20px;');
+                }
+            }, 100);
+        })();
+        
+        // Orijinal JavaScript kodları
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary/95', 'backdrop-blur-md');
+            } else {
+                navbar.classList.remove('bg-primary/95', 'backdrop-blur-md');
+            }
+        });
+        
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+        
+        mobileMenuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Close mobile menu when clicking outside
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        
+        // Accordion functionality
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('.accordion-icon');
+                
+                // Close all other accordions
+                document.querySelectorAll('.accordion-content').forEach(otherContent => {
+                    if (otherContent !== content) {
+                        otherContent.classList.remove('active');
+                        otherContent.previousElementSibling.querySelector('.accordion-icon').classList.remove('rotated');
+                    }
+                });
+                
+                // Toggle current accordion
+                content.classList.toggle('active');
+                icon.classList.toggle('rotated');
+            });
+        });
+        
+        // Arama ve Filtreleme Fonksiyonları
+        const searchInput = document.getElementById('searchInput');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const accordionItems = document.querySelectorAll('.accordion-item');
+        
+        let currentFilter = 'all';
+        let currentSearchTerm = '';
+        
+        // Arama fonksiyonu
+        function performSearch() {
+            currentSearchTerm = searchInput.value.toLowerCase();
+            filterItems();
+        }
+        
+        // Filtreleme fonksiyonu
+        function filterItems() {
+            accordionItems.forEach(item => {
+                const category = item.getAttribute('data-category');
+                const questionText = item.querySelector('h3').textContent.toLowerCase();
+                const answerText = item.querySelector('.accordion-content p').textContent.toLowerCase();
+                
+                const matchesCategory = currentFilter === 'all' || category === currentFilter;
+                const matchesSearch = currentSearchTerm === '' || 
+                    questionText.includes(currentSearchTerm) || 
+                    answerText.includes(currentSearchTerm);
+                
+                if (matchesCategory && matchesSearch) {
+                    item.classList.remove('hidden');
+                    // Arama terimini vurgula
+                    if (currentSearchTerm !== '') {
+                        highlightSearchTerm(item, currentSearchTerm);
+                    } else {
+                        removeHighlight(item);
+                    }
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+        
+        // Arama terimini vurgula
+        function highlightSearchTerm(item, term) {
+            const questionElement = item.querySelector('h3');
+            const answerElement = item.querySelector('.accordion-content p');
+            
+            highlightText(questionElement, term);
+            highlightText(answerElement, term);
+        }
+        
+        // Metni vurgula
+        function highlightText(element, term) {
+            const text = element.textContent;
+            const regex = new RegExp(`(${term})`, 'gi');
+            const highlightedText = text.replace(regex, '<span class="search-highlight">$1</span>');
+            element.innerHTML = highlightedText;
+        }
+        
+        // Vurguyu kaldır
+        function removeHighlight(item) {
+            const questionElement = item.querySelector('h3');
+            const answerElement = item.querySelector('.accordion-content p');
+            
+            questionElement.innerHTML = questionElement.textContent;
+            answerElement.innerHTML = answerElement.textContent;
+        }
+        
+        // Event listeners
+        if (searchInput) {
+            searchInput.addEventListener('input', performSearch);
+        }
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Aktif butonu güncelle
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filtreyi güncelle
+                currentFilter = button.getAttribute('data-category');
+                filterItems();
+            });
+        });
+        // Cookie Management System
+        class CookieManager {
+            constructor() {
+                this.cookieBanner = document.getElementById('cookieBanner');
+                this.cookieModal = document.getElementById('cookieModal');
+                this.consent = this.getConsent();
+                this.init();
+            }
+
+            init() {
+                if (!this.consent) {
+                    setTimeout(() => this.showBanner(), 1000);
+                } else {
+                    this.loadScripts();
+                }
+                this.bindEvents();
+            }
+
+            bindEvents() {
+                document.getElementById('acceptAllCookies').addEventListener('click', () => this.acceptAll());
+                document.getElementById('rejectAllCookies').addEventListener('click', () => this.rejectAll());
+                document.getElementById('cookieSettings').addEventListener('click', () => this.showModal());
+                document.getElementById('remindLater').addEventListener('click', () => this.remindLater());
+                document.getElementById('closeCookieModal').addEventListener('click', () => this.hideModal());
+                document.getElementById('saveCookieSettings').addEventListener('click', () => this.saveSettings());
+            }
+
+            showBanner() {
+                this.cookieBanner.classList.remove('translate-y-full');
+                this.cookieBanner.classList.add('translate-y-0');
+            }
+
+            hideBanner() {
+                this.cookieBanner.classList.add('translate-y-full');
+                this.cookieBanner.classList.remove('translate-y-0');
+            }
+
+            showModal() {
+                this.hideBanner();
+                this.cookieModal.classList.remove('opacity-0', 'invisible');
+                this.cookieModal.classList.add('opacity-100', 'visible');
+                this.loadCurrentSettings();
+            }
+
+            hideModal() {
+                this.cookieModal.classList.add('opacity-0', 'invisible');
+                this.cookieModal.classList.remove('opacity-100', 'visible');
+            }
+
+            loadCurrentSettings() {
+                const consent = this.getConsent();
+                if (consent) {
+                    document.getElementById('analyticsCookies').checked = consent.analytics;
+                    document.getElementById('marketingCookies').checked = consent.marketing;
+                }
+            }
+
+            acceptAll() {
+                this.setConsent({ necessary: true, analytics: true, marketing: true });
+                this.hideBanner();
+                this.loadScripts();
+            }
+
+            rejectAll() {
+                this.setConsent({ necessary: true, analytics: false, marketing: false });
+                this.hideBanner();
+            }
+
+            remindLater() {
+                this.hideBanner();
+                localStorage.setItem('cookieReminder', Date.now() + (24 * 60 * 60 * 1000));
+            }
+
+            saveSettings() {
+                const analytics = document.getElementById('analyticsCookies').checked;
+                const marketing = document.getElementById('marketingCookies').checked;
+                this.setConsent({ necessary: true, analytics, marketing });
+                this.hideModal();
+                this.loadScripts();
+            }
+
+            setConsent(consent) {
+                localStorage.setItem('cookieConsent', JSON.stringify(consent));
+                localStorage.removeItem('cookieReminder');
+            }
+
+            getConsent() {
+                const consent = localStorage.getItem('cookieConsent');
+                const reminder = localStorage.getItem('cookieReminder');
+                if (reminder && Date.now() < parseInt(reminder)) {
+                    return { reminded: true };
+                }
+                return consent ? JSON.parse(consent) : null;
+            }
+
+            loadScripts() {
+                const consent = this.getConsent();
+                if (!consent) return;
+
+                if (consent.analytics) {
+                    this.loadAnalyticsScripts();
+                }
+                if (consent.marketing) {
+                    this.loadMarketingScripts();
+                }
+
+                document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(script => {
+                    const consentType = script.dataset.consent;
+                    if ((consentType === 'analytics' && consent.analytics) || 
+                        (consentType === 'marketing' && consent.marketing)) {
+                        const newScript = document.createElement('script');
+                        newScript.innerHTML = script.innerHTML;
+                        if (script.src) newScript.src = script.src;
+                        script.parentNode.replaceChild(newScript, script);
+                    }
+                });
+            }
+
+            loadAnalyticsScripts() {
+                if (!window.gtag) {
+                    const script = document.createElement('script');
+                    script.async = true;
+                    script.src = 'https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID';
+                    document.head.appendChild(script);
+                    
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());
+                    gtag('config', 'GA_MEASUREMENT_ID');
+                }
+            }
+
+            loadMarketingScripts() {
+                if (!window.fbq) {
+                    !function(f,b,e,v,n,t,s)
+                    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                    n.queue=[];t=b.createElement(e);t.async=!0;
+                    t.src=v;s=b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t,s)}(window, document,'script',
+                    'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', 'YOUR_PIXEL_ID');
+                    fbq('track', 'PageView');
+                }
+            }
+        }
+
+        new CookieManager();
+    </script>
+</body>
+</html>
+
